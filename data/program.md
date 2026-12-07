@@ -1,6 +1,6 @@
 # Winter Arc — Hibrit Atletik Performans Programı (Aşama 4)
 
-> Bu program tıbbi tedavinin yerine geçmez. Ulnar sinir belirtisi (karıncalanma, uyuşma, 4.-5. parmakta güçsüzlük/sakarlık) olursa o hareketi bırak, doktoruna git.
+> Bu program tıbbi tedavinin yerine geçmez. Elde/kolda belirti (karıncalanma, uyuşma, 4.-5. parmakta güçsüzlük/sakarlık) olursa o hareketi bırak, doktoruna git.
 
 ---
 
@@ -13,16 +13,16 @@
 - **Başlangıç yükü kuralı:** Ayrı bir alışma haftası yok; ilk seanstan normal başla. Bildiğin hareketlerde şu anki yükünden (lat pulldown 55 kg, leg press 100 kg, dumbbell row 15 kg), yeni hareketlerde ilk setlerde hedef tekrarda **RIR 2-3** olacak yükü bulup başla.
 - **Kanıt etiketi:** Kaynağı olan kararlar §10'da. *Uygulama pratiği* yazan yerler kanıtla değil, yaygın koçluk uygulamasıyla verildi.
 
-### Ulnar sinir kuralları (her gün geçerli)
+### Dirsek kuralları (her gün geçerli)
 
 1. Doğrudan curl yok. Chin-up (avuç içi sana dönük) yok.
 2. Çekişlerde pronasyon (avuç aşağı) ya da nötr tutuş.
 3. Dirsek bükülü pozisyonda **izometrik bekleme yok** (row'un üstünde bekleme yok, bükülü kolla asılı kalma yok).
 4. Önkol plank'larında dirseğin ucuna değil önkola yüklen; altına minder kat.
 5. Belirti gelirse ağrı skalası uygulanmaz, **sıfır tolerans**: hareket o gün biter.
-6. Doktorun verdiği 110°'lik gece ateli doktorun dediği gibi devam eder.
+6. Gece ateli talimata göre devam eder.
 
-### Boyun / duruş (MR: düzleşme, bası yok) — günlük, salondan bağımsız
+### Boyun / duruş — günlük, salondan bağımsız
 
 Önceki programdaki blok aynen sürüyor, 5 dk: chin tuck 2-3×10 (2-3 sn tut) · torasik ekstansiyon foam roller'da 2×8-10 · üst trapez/levator germe gerekirse 2×20-30 sn/yan. Hepsi nazik, ağrısız; boyun çatlatma ve agresif yük yok.
 
@@ -120,7 +120,7 @@ Prone arm-and-leg opening (yüzüstü kol-bacak açma) ayrıca yok: P1-P2 ve cor
   - Havlu: sağ koltuk altında (hocanın kurduğu şekilde).
   - Başlangıç: el sırta doğru, dirsek ~45°.
 - **Yapılışı:** Hocanın gösterdiği gibi: dirseği açarak (≈180°'ye doğru) dumbbell'ı tavana doğru kaldır, kontrollü geri dön.
-- **Dikkat edilmesi gerekenler:** Hocanın gösterdiği pozisyonu bozma; ben hareketi görmeden açıyı değiştirmiyorum. Dirsek ucu yere ya da sert yüzeye basmasın (ulnar). Omuz önünde batma olursa ROM'u kısalt.
+- **Dikkat edilmesi gerekenler:** Hocanın gösterdiği pozisyonu bozma; ben hareketi görmeden açıyı değiştirmiyorum. Dirsek ucu yere ya da sert yüzeye basmasın (dirsek kuralı). Omuz önünde batma olursa ROM'u kısalt.
 - **Progression:** 12 temiz tekrar ve hareket sonunda sağ omuzda kontrol kaybı yok → +0,5-1 kg.
 - **Regression:** Ağırlıksız ya da yarım ROM.
 - **Alternatif:** Cable Reverse Fly (E4), tek kol, hafif.
@@ -154,7 +154,7 @@ Prone arm-and-leg opening (yüzüstü kol-bacak açma) ayrıca yok: P1-P2 ve cor
   - Blok 1: dizler yerde ya da eller bench'te (eğimli).
   - Eller omuz altında, dirsekler kilitli değil ama düz.
 - **Yapılışı:** Dirsekleri bükmeden kürek kemiklerini birbirine yaklaştır (göğüs hafif iner), sonra yeri iterek kürekleri aç; sırt hafif kubbeleşir. Üstte 1-2 sn it.
-- **Dikkat edilmesi gerekenler:** Omuzlar kulağa kalkmasın. Bel çökmesin. Impingement geçmişin var; omuz önünde sıkışma hissi olursa eğimli varyanta dön.
+- **Dikkat edilmesi gerekenler:** Omuzlar kulağa kalkmasın. Bel çökmesin. Omuz önünde sıkışma hissi olursa eğimli varyanta dön.
 - **Progression:** Bench'te 15 temiz tekrar → yerde dizler üstü → tam şınav pozisyonu → daha kalın bant.
 - **Regression:** Duvarda (wall push-up plus).
 - **Alternatif:** Cable serratus punch: makara göğüs hizasında, düz kolla öne uzanma (yumruk değil, sadece kürek kemiği uzanması).
@@ -230,7 +230,7 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
   - Dirsek: bar altında, aşağı doğru (geriye kaldırma bileği büker).
   - Gövde: derin nefes al, karın tut (brace).
 - **Yapılışı:** Kalça ve diz birlikte bükülür; dizler ayak parmağı yönünde ilerler. Pelvis nötrken inebildiğin en derine (genelde paralel ya da biraz altı) in. Ayak ortasından iterek kalk; göğüs ve kalça aynı hızla yükselsin.
-- **Dikkat edilmesi gerekenler:** Skolyoz: barın bir tarafa kaydığını, bir kalçaya kaçtığını fark edersen (telefon kaydı önden) yükü düşür. Bar boynuna basıyorsa (servikal düzleşme) barı biraz aşağı al. Alt noktada belin yuvarlanması (butt wink) başlıyorsa derinliği o noktanın üstünde kes.
+- **Dikkat edilmesi gerekenler:** Asimetri: barın bir tarafa kaydığını, bir kalçaya kaçtığını fark edersen (telefon kaydı önden) yükü düşür. Bar boynuna basıyorsa barı biraz aşağı al. Alt noktada belin yuvarlanması (butt wink) başlıyorsa derinliği o noktanın üstünde kes.
 - **Progression:** 3 setin hepsinde 8 tekrar RIR 3'te ve teknik videoda temiz → +2,5-5 kg, tekrar 6'dan yeniden.
 - **Regression:** Goblet squat (dumbbell göğüste) 3×8-10.
 - **Alternatif:** Leg press (100 kg'dan RIR 3'e göre) ya da Smith squat.
@@ -338,7 +338,7 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
   - Alttaki bacak bench'in altında, serbest.
   - Destek: önkol, altında katlanmış minder; ağırlık önkolun ortasında, dirsek ucunda değil.
 - **Yapılışı:** Üst bacağın bench'e bastırarak kalçayı kaldır, vücut düz bir çizgi; alt bacağı bench'e yaklaştırmaya çalış. Süreyi tut.
-- **Dikkat edilmesi gerekenler:** Ulnar: dirsek ucuna yük binerse ya da 4.-5. parmakta his olursa düz kol (el ile) versiyona geç. Kalça düşmesin.
+- **Dikkat edilmesi gerekenler:** Dirsek kuralı: dirsek ucuna yük binerse ya da 4.-5. parmakta his olursa düz kol (el ile) versiyona geç. Kalça düşmesin.
 - **Progression:** 2×20 sn temiz → 3×20 sn → uzun kaldıraç (ayak bileği bench'te) 2×10 sn.
 - **Regression:** Yan plank dizler üstü + üst bacakla bench'e bastırma.
 - **Alternatif:** Cable hip adduction (makara ayak bileğinde, ayakta).
@@ -356,7 +356,7 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
   - Ayaklar kalça genişliğinde.
   - Önkol altında minder, ağırlık önkol ortasında.
 - **Yapılışı:** Kalçayı sık, kaburgaları pelvise doğru çek (hafif posterior tilt), dirsekleri ayaklara doğru "çekiyormuş" gibi gerginlik yarat. Kısa nefeslerle tut.
-- **Dikkat edilmesi gerekenler:** Bel çökmesin. Ulnar kuralı: dirsek ucuna yüklenme; belirti olursa düz kol plank.
+- **Dikkat edilmesi gerekenler:** Bel çökmesin. Dirsek kuralı: dirsek ucuna yüklenme; belirti olursa düz kol plank.
 - **Progression:** 3×20 sn tam gerginlik → body saw (ayaklar havlu üstünde kayarak) ya da ab rollout (barbell ile, dizler yerde).
 - **Regression:** Normal plank 3×30 sn ya da dizler yerde RKC.
 - **Alternatif:** Dead bug 3×8/taraf.
@@ -374,7 +374,7 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
 - **Set sayısı:** 3
 - **Tekrar sayısı / süre:** 8-12
 - **Dinlenme:** 90-120 sn
-- **Yoğunluk:** RIR 2-3, tempo 2-0-1-1 (üstte bekleme yok, ulnar kuralı)
+- **Yoğunluk:** RIR 2-3, tempo 2-0-1-1 (üstte bekleme yok, dirsek kuralı)
 - **Ekipman:** Smith machine
 - **Kurulum:**
   - Bar yüksekliği: Blok 1'de kalça-göbek hizası (gövde yerle ~30-45° açı). Bar alçaldıkça zorlaşır.
@@ -419,7 +419,7 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
   - Gövde: 10-20° geriye eğik, göğüs yukarı.
   - Tutuş: nötr (avuçlar karşılıklı); geniş nötr tutamak varsa onu tercih et.
 - **Yapılışı:** Önce kürekleri aşağı al, sonra dirsekleri kaburgalara doğru çekerek tutamağı göğüs üstüne getir. Beklemeden yukarı bırak, en üstte latları tam uzat.
-- **Dikkat edilmesi gerekenler:** 80 kg'da form bozuluyorsa o yük henüz senin değil; gövde sallanırsa yük fazla. Ulnar: tutamağı aşırı sıkma, kavrama orta.
+- **Dikkat edilmesi gerekenler:** 80 kg'da form bozuluyorsa o yük henüz senin değil; gövde sallanırsa yük fazla. Dirsek kuralı: tutamağı aşırı sıkma, kavrama orta.
 - **Progression:** 3×12 RIR 2 → +2,5-5 kg.
 - **Regression:** Yükü düşür ya da tek kol cable pulldown.
 - **Alternatif:** Pronasyon tutuşla pulldown (omuz genişliğinin biraz dışı).
@@ -491,7 +491,7 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
   - Dumbbell yanda, kol düz, omuz aşağıda.
   - Tutuş dumbbell'ın ortasından.
 - **Yapılışı:** Dik dur, gövde yüke doğru eğilmesin; kısa ve kontrollü adımlarla yürü. Sağ el önce.
-- **Dikkat edilmesi gerekenler:** Ulnar: 4.-5. parmakta karıncalanma ya da kavramanın "elden kayması" erken başlarsa setini bitir ve not al (takip verisi).
+- **Dikkat edilmesi gerekenler:** 4.-5. parmakta karıncalanma ya da kavramanın "elden kayması" erken başlarsa setini bitir ve not al (takip verisi).
 - **Progression:** 2×40 m dik postürle → +2-4 kg; ya da Blok 2'de farmer carry (iki el) ağır.
 - **Regression:** Daha hafif ya da daha kısa mesafe.
 - **Alternatif:** Barbell'i tek elden ortasından tutarak yürümek (daha zor denge).
@@ -508,7 +508,7 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
   - İki plaka (ör. 2×5 kg, sonra 2×10 kg) birleşik, düz yüzler dışarıda.
   - Başparmak bir tarafta, dört parmak diğer tarafta; kol yanda düz.
 - **Yapılışı:** Plakaları yerden kaldır ve süre boyunca tut. Sağ el önce.
-- **Dikkat edilmesi gerekenler:** Pinch'in ana kasları (adductor pollicis, ilk dorsal interosseöz) ulnar sinirle çalışır. Bu hareket sinir durumunu da gösterir: sağ-sol farkı aniden açılırsa ya da parmaklarda his değişirse dur. Max'a kadar gitme, seti RPE 7'de bitir.
+- **Dikkat edilmesi gerekenler:** Bu hareket elin durumunu da gösterir: sağ-sol farkı aniden açılırsa ya da parmaklarda his değişirse dur. Max'a kadar gitme, seti RPE 7'de bitir.
 - **Progression:** 2×30 sn → daha ağır plaka çifti.
 - **Regression:** Daha hafif plakalar ya da 10-15 sn.
 - **Alternatif:** Wrist roller (yukarı-aşağı 2-3 tur, önkol dayanıklılığı).
@@ -532,7 +532,7 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
   - Barbell ucu göğüs önünde, iki el üst üste, kollar neredeyse düz.
   - Ayaklar omuzdan geniş, dizler hafif bükülü.
 - **Yapılışı:** Barı bir kalçanın yanına doğru yay çizerek indir; dönüş arka ayağın pivotu ve kalçanın dönmesiyle gelir, kollar sadece barı taşır. Diğer kalçaya aynı yaydan geç.
-- **Dikkat edilmesi gerekenler:** Dönüş belden değil kalça ve göğüs kafesinden. Skolyoz: bir tarafa dönüş belirgin kısıtlıysa iki tarafı da kısıtlı açıda eşit yap, zorlama.
+- **Dikkat edilmesi gerekenler:** Dönüş belden değil kalça ve göğüs kafesinden. Asimetri: bir tarafa dönüş belirgin kısıtlıysa iki tarafı da kısıtlı açıda eşit yap, zorlama.
 - **Progression:** 3×8 temiz → hız artır (Blok 2) → +2,5 kg → Blok 3: Landmine Rotational Push (yumruk yasağı kalktıysa ve omuz ağrısızsa).
 - **Regression:** Daha küçük yay.
 - **Alternatif:** Cable woodchop (yüksekten alçağa), hızlı ama kontrollü.
@@ -586,7 +586,7 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
   - Dirsek: gövdeyle ~30-45°.
   - Vücut baştan topuğa düz, kalça sıkılı.
 - **Yapılışı:** Göğüs yere 3-5 cm kalana dek in, yeri iterek çık; üstte kürekleri açarak ekstra 2-3 cm it ("plus").
-- **Dikkat edilmesi gerekenler:** Impingement geçmişi: omuzlar kulağa kalkıp öne yuvarlanmasın. Bilek ağrısı olursa dumbbell'ları tutarak (nötr bilek) yap.
+- **Dikkat edilmesi gerekenler:** Omuzlar kulağa kalkıp öne yuvarlanmasın. Bilek ağrısı olursa dumbbell'ları tutarak (nötr bilek) yap.
 - **Progression:** Max'ın %70'iyle 3 set kolay → tekrar ekle; 3×25 RIR 2 → OPM aşamalarına geç (§9).
 - **Regression:** Eller bench'te (eğimli şınav).
 - **Alternatif:** Dumbbell floor press.
@@ -620,7 +620,7 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
 - **Ekipman:** Pull-up bar
 - **Kurulum:**
   - Tutuş: pronasyon, omuz genişliği; başparmak barın etrafında.
-  - Kollar tam düz (dirsek bükülü asılma yok — ulnar).
+  - Kollar tam düz (dirsek bükülü asılma yok — dirsek kuralı).
 - **Yapılışı:** Ayaklar yerden kesilsin. İlk 5 sn kürekleri hafif aşağı çek (aktif), sonra omzu rahat bırakmadan hafif aktiflikte as.
 - **Dikkat edilmesi gerekenler:** Omuz önünde batma ya da 4.-5. parmakta karıncalanma = in. Sağ omuz tamamen "asılı kalıp" kulağa gidiyorsa aktif pozisyonu koru.
 - **Progression:** 3×30 sn → 3×45 sn → Blok 2: scapular pull-up 3×8, sonra negatif pull-up (pronasyon).
@@ -629,7 +629,7 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
 
 ### C7. Side Plank
 - **Hareket adı:** Side Plank
-- **Hedef:** Anti-lateral flexion; quadratus lumborum ve oblikler. Skolyoz için iki taraf karşılaştırması da sağlar.
+- **Hedef:** Anti-lateral flexion; quadratus lumborum ve oblikler. Sağ-sol karşılaştırması da sağlar.
 - **Set sayısı:** 2/taraf
 - **Tekrar sayısı / süre:** 20-40 sn/taraf
 - **Dinlenme:** 30 sn
@@ -639,7 +639,7 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
   - Önkol omzun tam altında; altında minder, ağırlık önkolun ortasında.
   - Ayaklar üst üste ya da üstteki ayak önde (daha kolay).
 - **Yapılışı:** Kalçayı kaldır, baş-kalça-ayak düz çizgi; süreyi tut. Sağ ve sol süreyi kaydet.
-- **Dikkat edilmesi gerekenler:** Ulnar: dirsek ucuna yüklenme; belirti olursa düz kol (el ile) side plank. Kalça öne-arkaya dönmesin.
+- **Dikkat edilmesi gerekenler:** Dirsek kuralı: dirsek ucuna yüklenme; belirti olursa düz kol (el ile) side plank. Kalça öne-arkaya dönmesin.
 - **Progression:** 2×40 sn → üstteki kol yukarı uzatılmış ya da üst bacak havada.
 - **Regression:** Dizler bükülü side plank.
 - **Alternatif:** Suitcase carry (B7) zaten aynı fonksiyonu çalıştırıyor.
@@ -654,7 +654,7 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
 - **Ekipman:** Mat; ayakları sabitlemek için dumbbell ya da bench altı (gerekirse)
 - **Kurulum:**
   - Sırtüstü, dizler ~90°, ayaklar yerde.
-  - Kollar göğüste çapraz (eller başın arkasında **değil**; boyun düzleşmesi var, başı çekme riski).
+  - Kollar göğüste çapraz (eller başın arkasında **değil**; boynu korumak için, başı çekme riski).
 - **Yapılışı:** Çeneyi hafif içeri al, omurgayı yukarıdan aşağı kıvırarak otur; dirsekler dizlere yaklaşınca kontrollü geri in.
 - **Dikkat edilmesi gerekenler:** Bel ya da boyunda ağrı = set biter. Ayaklar sabitken kalça fleksörü daha çok çalışır; normal.
 - **Progression:** Max'ın %60'ıyla 3 set kolay → set başına +3-5 tekrar; 3×30 → OPM aşamaları (§9).
@@ -683,7 +683,7 @@ Interval ile power aynı güne konmuyor; ağır alt vücut (A) ile 4×4 arasınd
 - **Ekipman:** Normal kondisyon bisikleti
 - **Kurulum:**
   - Sele yüksekliği: pedal en alttayken diz ~25-35° bükülü kalsın (bacak tam düz değil).
-  - Gidon: omuzları kulağa kaldırmadan, dirsekler hafif bükülü; dirseği gidona dayayıp yaslanma (ulnar).
+  - Gidon: omuzları kulağa kaldırmadan, dirsekler hafif bükülü; dirseği gidona dayayıp yaslanma (dirsek kuralı).
 - **Yapılışı:** 80-90 rpm civarı akıcı pedal; direnci konuşma testine göre ayarla.
 - **Dikkat edilmesi gerekenler:** Bileği bükük tutma; elleri gidonun üstünde nötr tut.
 - **Progression:** Aynı RPE'de daha yüksek direnç/watt ya da süre +5 dk (en çok 45 dk).
@@ -904,7 +904,7 @@ Mantık: germe ve kuvvet antrenmanı ROM'u benzer artırıyor; bu yüzden pasif 
 - **Ekipman:** Mat
 - **Kurulum:** Dört ayak; kalça topuklara doğru biraz geride (beli sabitler), bir el başın arkasında.
 - **Yapılışı:** Dirseği karşı dirseğe doğru indir, sonra tavana doğru çevir; gözler dirseği takip etsin. Uçta 2 sn.
-- **Dikkat edilmesi gerekenler:** Dönüş belden değil göğüs kafesinden. Skolyoz: iki taraf arasında fark olması beklenir, kısıtlı tarafı zorlamadan çalış, açıları kaydet.
+- **Dikkat edilmesi gerekenler:** Dönüş belden değil göğüs kafesinden. İki taraf arasında fark olması beklenir, kısıtlı tarafı zorlamadan çalış, açıları kaydet.
 - **Progression:** Uçta 3 nefes, ya da dirsek yukarıdayken 3 sn aktif tutuş.
 - **Regression:** Yan yatış open book (dizler bükülü).
 - **Alternatif:** Foam roller üstünde torasik ekstansiyon (2×8).
@@ -998,7 +998,7 @@ Sıra: 5 dk bisiklet → P3, P6 → E1-E5. Hafif-orta, RIR 1-2; ağırlıkla de�
   - Dirsekler gövde yanında, ~90° başla (derin bükülmüş pozisyondan başlama).
   - Gövde hafif öne eğik.
 - **Yapılışı:** Dirsekler sabit, önkolları aşağı it; en altta ipi hafif dışa aç, 2 sn'de 90°'ye geri dön.
-- **Dikkat edilmesi gerekenler:** Bazı kubital tünel vakalarında triceps belirtiyi artırabiliyor; iç dirsekte ya da 4.-5. parmakta his olursa bu hareketi bırak. Overhead triceps extension (dirsek tam bükülü) programda yok.
+- **Dikkat edilmesi gerekenler:** Bazı dirsek hassasiyetlerinde triceps belirtiyi artırabiliyor; iç dirsekte ya da 4.-5. parmakta his olursa bu hareketi bırak. Overhead triceps extension (dirsek tam bükülü) programda yok.
 - **Progression:** 3×15 RIR 1-2 → bir kademe ağır.
 - **Regression:** Daha hafif ya da düz bar tutamak.
 - **Alternatif:** Tek kol cable pushdown.
@@ -1011,7 +1011,7 @@ Sıra: 5 dk bisiklet → P3, P6 → E1-E5. Hafif-orta, RIR 1-2; ağırlıkla de�
 
 | Blok | Süre | Odak | Geçiş kriteri (hepsi) |
 |---|---|---|---|
-| 1 — Taban | 3-4 hf | Teknik, tendon, aerobik taban, RIR 2-3 | 2 hf ulnar belirti 0 · R6 (20 dk sürekli koşu) tibialis ≤3/10 · sağ-sol farkı <%10 (suitcase, pinch, row tekrarı) · omuz ağrısı ≤2/10 |
+| 1 — Taban | 3-4 hf | Teknik, tendon, aerobik taban, RIR 2-3 | 2 hf dirsek/el belirtisi 0 · R6 (20 dk sürekli koşu) tibialis ≤3/10 · sağ-sol farkı <%10 (suitcase, pinch, row tekrarı) · omuz ağrısı ≤2/10 |
 | 2 — Kuvvet/Hipertrofi | 6-8 hf | Ana kaldırışlarda yük, hacim, 4×4 bisiklet | R8 (40 dk) · ana kaldırışlarda Blok 1 başına göre e1RM +%10 · OPM-2 tamam |
 | 3 — Power/Spesifik | 6 hf | Kuvveti koru, power, koşuda 4×4, raunt kondisyonu, OPM | — (blok sonu test → yeni döngü ya da revizyon) |
 
@@ -1083,7 +1083,7 @@ Takvim dolsa bile kriter yoksa blok uzar. Her blok sonunda 1 deload haftası.
 ### 8.4 Hedefler
 
 **Kısa vadeli (Blok 1 sonu, ~4 hafta):**
-- Ulnar belirti 0 korunmuş; omuz ağrısı ≤2/10.
+- Dirsek/el belirtisi 0 korunmuş; omuz ağrısı ≤2/10.
 - R6: 20 dk kesintisiz koşu, tibialis ≤3/10.
 - Suitcase, pinch, archer row'da sağ-sol farkı <%10.
 - Push-up max başlangıca göre +%30; dead hang ≥45 sn.
@@ -1124,7 +1124,7 @@ Her gün 30 sn, telefonda not:
 
 | Alan | Ölçek | Kural |
 |---|---|---|
-| Ulnar belirti (karıncalanma, uyuşma, 4.-5. parmakta güçsüzlük/sakarlık, gece belirtisi) | Var/Yok | **Sıfır tolerans.** Var → tetikleyen hareket o gün biter; tekrarlıyorsa doktora. Ağrı skalası uygulanmaz. |
+| Dirsek/el belirtisi (karıncalanma, uyuşma, 4.-5. parmakta güçsüzlük/sakarlık, gece belirtisi) | Var/Yok | **Sıfır tolerans.** Var → tetikleyen hareket o gün biter; tekrarlıyorsa doktora. Ağrı skalası uygulanmaz. |
 | Sağ omuz | 0-10 | ≤2 yeşil · 3-4 sarı (ilerleme yok) · ≥5 ya da ertesi gün geçmeyen → o hareketi bir adım geri al |
 | Tibialis (koşu sırasında + ertesi sabah) | 0-10 | ≤3 yeşil · 4-5 sarı (aşamayı tekrarla) · >5 ya da sabaha geçmiyor → bir aşama geri |
 | Boyun / bel | 0-10 | Omuz kuralıyla aynı |
@@ -1137,14 +1137,14 @@ Tendon ve kas için kullandığım model Silbernagel'in ağrı takip modelinden 
 
 ### 8.8 Program ne zaman revize edilir
 
-- **Ulnar belirti geri gelirse:** Grip ve çekiş hacmi düşürülür, doktor kontrolü.
+- **Dirsek/el belirtisi geri gelirse:** Grip ve çekiş hacmi düşürülür, doktor kontrolü.
 - **Curl yasağı kalkarsa:** Hammer curl ve chin-up eklenir; çekiş tutuşları serbestleşir.
 - **Yumruk yasağı kalkarsa:** Landmine rotational push, torba çalışması, D7'ye yumruk eklenir.
 - **Sağ omuz ≥4/10 iki seans üst üste:** B5 ve overhead varyantları çıkar, Blok 1 seviyesine dönülür.
 - **Kilo 3 hafta düşmüyorsa** (uyum iyiyken): kalori ayarı.
 - **Ana kaldırışlarda 3 hafta plato** (toparlanma iyiyken): hacim ya da hareket varyasyonu.
 - **Sürekli 3 gün gidebiliyorsan:** A-B-C + kısa kondisyon kalıcı plan olur; D ve E içerikleri dağıtılır.
-- **Yeni tanı, MR ya da hekim talimatı:** Önce o.
+- **Yeni hekim talimatı:** Önce o.
 
 ---
 
@@ -1203,12 +1203,11 @@ Yer: C gününün ısınmasında (Blok 1: 2×max'ın %50'si) ya da D'deki koşud
 | Statik/PNF germe kronik ROM artışı | [Meta-analiz 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10980866) | Meta-analiz |
 | PAILs/RAILs | Hakemli kontrollü çalışma bulunamadı | Uygulama pratiği |
 | Prone pozisyonlar alt trapez için; serratus için kanıt tutarsız | [PMC4886800](https://pmc.ncbi.nlm.nih.gov/articles/PMC4886800), [PMC7202723](https://pmc.ncbi.nlm.nih.gov/articles/PMC7202723) | EMG derlemeleri, sağlıklı denekler |
-| Push-up plus serratus; impingement'ta erken modifiye | [Ludewig 2004](https://pubmed.ncbi.nlm.nih.gov/14977678/), [PMC2841059](https://pmc.ncbi.nlm.nih.gov/articles/PMC2841059/) | EMG/kinematik |
+| Push-up plus serratus; omuz hassasiyetinde erken modifiye | [Ludewig 2004](https://pubmed.ncbi.nlm.nih.gov/14977678/), [PMC2841059](https://pmc.ncbi.nlm.nih.gov/articles/PMC2841059/) | EMG/kinematik |
 | A-skip sprint mekaniğini dizde taklit etmiyor → sadece ısınma | [Limerick tezi](https://researchrepository.ul.ie/articles/thesis/The_biomechanical_specificity_of_running_drills_to_sprint_performance/19823143), [Manitoba](https://mspace.lib.umanitoba.ca/handle/1993/1215) | Kinematik; transfer zayıf |
 | Alt vücut kuvveti yumruk kuvvetiyle ilişkili | [Özet](https://sites.nd.edu/biomechanics-in-the-wild/2021/04/07/packing-a-punch-does-strength-indicate-boxing-performance/), [Pinto 2026](https://shura.shu.ac.uk/37481/1/Pinto%20et%20al%202026%20Training%20and%20Punch%20Performance.pdf) | Korelasyonel |
 | Med ball → yumruk transferi | Doğrudan RCT bulunamadı ([PeerJ 2025](https://peerj.com/articles/19928) dolaylı) | Zayıf/dolaylı |
 | Sit-up bel riski | [McGill (Waterloo)](https://uwaterloo.ca/health/news/professor-stuart-mcgill-explains-risks-associated-sit-ups) | Biyomekanik modelleme, klinik sonuç yok |
-| Kubital tünel: uzun dirsek fleksiyonu ve iç dirseğe bası tetikleyici; bazı vakalarda triceps | [HSS](https://www.hss.edu/health-library/conditions-and-treatments/cubital-tunnel-syndrome), [StatPearls](https://www.ncbi.nlm.nih.gov/books/NBK538259/), [protokol](https://www.courts.ri.gov:443/Courts/workerscompensationcourt/MedicalAdvisoryBoard/PDFs/29%20Cubital%20Tunnel%20Syndrome%20Protocol.pdf) | Klinik rehber |
 | Ağrı takip modeli (tendon/kas) | [Silbernagel 2007](https://search.pedro.org.au/search-results/record-detail/18389) | RCT, Aşil tendinopatisi |
 | Tendon kastan yavaş uyum sağlar → plyo tolerans kriterine bağlı | [Physoc](https://www.physoc.org/magazine-articles/exercise-induced-adaptations-in-tendon-tissue/) | Derleme |
 | Plyo temas sayıları, knee-to-wall eşiği, sRPE, landmine'in omuz dostu olması | — | Uygulama pratiği |

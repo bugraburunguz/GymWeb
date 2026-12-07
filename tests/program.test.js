@@ -59,6 +59,12 @@ test('index.html: gün seçici, diyet, takviye; eski bölümler kaldırıldı', 
   assert.match(html, /js\/program\.js/);
 });
 
+test('public sayfa: teşhis ayrıntısı yok (nötr ifade)', () => {
+  const re = /ulnar|kubital|cubital|skolyoz|MR:|impingement|düzleşme|nöropati/i;
+  assert.doesNotMatch(md, re);
+  assert.doesNotMatch(html, re);
+});
+
 test('.nojekyll var (program.md ham hâliyle yayınlansın)', () => {
   assert.ok(fs.existsSync(path.join(root, '.nojekyll')));
 });
