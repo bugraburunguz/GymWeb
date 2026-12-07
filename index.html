@@ -3,680 +3,382 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BURUNGUZ GYM — Dönüş Protokolü</title>
-<meta name="description" content="Winter Arc dönüş fazı: alt vücut güç + omuz/skapular rehab + kondisyon programı.">
+<title>BURUNGUZ GYM — Winter Arc</title>
+<meta name="description" content="Winter Arc hibrit atletik program: gün gün antrenman, mobilite, kondisyon, One Punch Man hazırlığı, diyet ve takviye.">
 <meta name="theme-color" content="#0B0B0F">
-<script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script>
-tailwind.config = {
-  theme: {
-    extend: {
-      colors: { ink:'#0B0B0F', neon:'#CCFF00' },
-      fontFamily: { display:['Anton','sans-serif'], sans:['Inter','sans-serif'] }
-    }
-  }
-}
-</script>
 <style>
-  /* Carbon Volt Industrial — tokens: docs/design/gym_design/carbon_volt_industrial/DESIGN.md */
-  :root{--volt:#CCFF00;--ink:#0B0B0F;--tile:rgba(255,255,255,.04);--tile-line:rgba(255,255,255,.08);--text-2:rgba(255,255,255,.65);--text-3:rgba(255,255,255,.35)}
-  html{scroll-behavior:smooth}
-  section[id],header[id]{scroll-margin-top:4.5rem}
-  body{background:#0B0B0F;color:#fff;font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  body.menu-open{overflow:hidden}
-  ::selection{background:#CCFF00;color:#0B0B0F}
-  :focus-visible{outline:1px solid #CCFF00;outline-offset:3px;box-shadow:0 0 16px rgba(204,255,0,.25);border-radius:8px}
-
-  .grid-bg{background-image:radial-gradient(circle at 20% 10%,rgba(204,255,0,.08),transparent 40%),radial-gradient(circle at 85% 30%,rgba(204,255,0,.05),transparent 45%),linear-gradient(#0B0B0F,#0B0B0F);background-attachment:fixed}
-
-  /* Yüzeyler */
-  .glass{background:rgba(20,20,26,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.10)}
-  .tile{background:var(--tile);border:1px solid var(--tile-line);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
-  .tile:hover{transform:translateY(-4px);border-color:rgba(204,255,0,.5);box-shadow:0 10px 40px -10px rgba(204,255,0,.25)}
-  .callout{background:var(--tile);border:1px solid var(--tile-line);border-left:4px solid var(--volt);border-radius:16px}
-  .no-lift:hover{transform:none;border-color:var(--tile-line);box-shadow:none}
+  /* Carbon Volt Industrial — tokenlar: docs/design/gym_design */
+  :root{--volt:#CCFF00;--ink:#0B0B0F;--panel:#131318;--tile:rgba(255,255,255,.04);--line:rgba(255,255,255,.08);--line-2:rgba(255,255,255,.14);--text:#fff;--text-2:rgba(255,255,255,.72);--text-3:rgba(255,255,255,.42);--r:16px;--nav:60px}
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ink);color:var(--text);font:400 15px/1.55 'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+    background-image:radial-gradient(circle at 15% 0%,rgba(204,255,0,.07),transparent 40%),radial-gradient(circle at 90% 25%,rgba(204,255,0,.04),transparent 45%);background-attachment:fixed}
+  ::selection{background:var(--volt);color:var(--ink)}
+  a{color:var(--volt)}
+  :focus-visible{outline:2px solid var(--volt);outline-offset:3px;border-radius:8px}
+  h1,h2,h3,h4,h5,h6{margin:0}
+  p{margin:.5rem 0}
+  section[id]{scroll-margin-top:calc(var(--nav) + 12px)}
+  .wrap{max-width:72rem;margin:0 auto;padding:0 16px}
 
   /* Tipografi */
-  .neon-text{color:#CCFF00}
-  .d-xl{font-family:'Anton',sans-serif;text-transform:uppercase;font-size:3rem;line-height:3.25rem;letter-spacing:-.01em}
-  .h2{font-family:'Anton',sans-serif;text-transform:uppercase;font-size:2rem;line-height:2.25rem}
-  .h3{font-family:'Anton',sans-serif;text-transform:uppercase;font-size:1.5rem;line-height:1.75rem;letter-spacing:.01em}
-  @media(min-width:768px){.d-xl{font-size:4.5rem;line-height:4.75rem;letter-spacing:-.02em}.h2{font-size:2.75rem;line-height:3rem}}
-  .eyebrow{display:flex;align-items:center;gap:.6rem;font-weight:700;letter-spacing:.3em;font-size:.6875rem;line-height:.875rem;text-transform:uppercase;color:#CCFF00}
-  .eyebrow .sq{width:8px;height:8px;background:#CCFF00;box-shadow:0 0 8px #CCFF00;flex:none}
-  .eyebrow .ic{width:14px;height:14px;flex:none}
+  .display{font-family:'Anton',sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:-.01em;line-height:.95;font-size:clamp(3rem,12vw,6rem)}
+  .h2{font-family:'Anton',sans-serif;text-transform:uppercase;font-weight:400;font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.05}
+  .neon{color:var(--volt)}
+  .eyebrow{display:flex;align-items:center;gap:.6rem;margin:0 0 .6rem;font-weight:700;letter-spacing:.28em;font-size:.68rem;text-transform:uppercase;color:var(--volt)}
+  .eyebrow .sq{width:8px;height:8px;background:var(--volt);box-shadow:0 0 8px var(--volt);flex:none}
+  .chip{display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line-2);border-radius:999px;padding:5px 12px;font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#cbd5e1;background:rgba(20,20,26,.5);white-space:nowrap}
+  .chip-volt{background:rgba(204,255,0,.12);border-color:rgba(204,255,0,.3);color:var(--volt);font-weight:700}
+  .chip .dot{width:6px;height:6px;border-radius:999px;background:var(--volt)}
+  code{font-size:.85em;background:rgba(255,255,255,.07);padding:1px 5px;border-radius:5px}
 
-  /* Çip */
-  .chip{display:inline-flex;align-items:center;gap:.5rem;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:5px 12px;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#cbd5e1;background:rgba(20,20,26,.5)}
-  .chip-volt{background:rgba(204,255,0,.12);border-color:rgba(204,255,0,.3);color:#CCFF00;font-weight:700}
-  .chip .dot{width:6px;height:6px;border-radius:999px;background:#CCFF00;flex:none}
-
-  /* Butonlar */
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:0 1.5rem;border-radius:12px;font-weight:600;font-size:.875rem;letter-spacing:.05em;text-transform:uppercase;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
-  .neon-btn{background:#CCFF00;color:#0B0B0F;font-weight:700}
-  .neon-btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px -6px rgba(204,255,0,.6)}
-  .btn-glass{color:#fff}
-  .btn-glass:hover{transform:translateY(-2px);border-color:rgba(204,255,0,.5)}
-  .btn-sm{min-height:40px;padding:0 1.25rem}
-
-  /* Egzersiz satırı */
-  .ex{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.08);font-size:.92rem}
-  .ex:last-child{border-bottom:none}
-  .ex .n{color:#e5e7eb;font-weight:500}
-  .ex .n small{display:block;margin-top:2px;font-size:.78rem;font-weight:400;line-height:1.35;color:#9ca3af}
-  .ex .v{color:#CCFF00;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;padding-top:1px}
-
-  /* Madde imi */
-  .bul{position:relative;padding-left:1.4rem}
-  .bul::before{content:"";position:absolute;left:0;top:.55em;width:7px;height:7px;border-radius:999px;background:#CCFF00;box-shadow:0 0 8px rgba(204,255,0,.5)}
-  .hl{color:#CCFF00;font-weight:600}
-
-  /* Tablo */
-  .tbl-wrap{overflow-x:auto;border-radius:16px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.02)}
-  .tbl{width:100%;border-collapse:collapse;font-size:.875rem;color:#d1d5db}
-  .tbl thead tr{background:rgba(255,255,255,.05);text-align:left;color:#9ca3af;text-transform:uppercase;font-size:.75rem;letter-spacing:.08em}
-  .tbl th,.tbl td{padding:.85rem 1rem;vertical-align:top}
-  .tbl tbody tr{border-top:1px solid rgba(255,255,255,.05)}
-  .tbl tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
-  .tbl td:first-child{color:#CCFF00;font-weight:700}
-  .sticky-first td:first-child,.sticky-first th:first-child{position:sticky;left:0;background:#131318;z-index:1}
-  .sticky-first tbody tr:nth-child(even) td:first-child{background:#16161b}
-  @media(max-width:767px){
-    .stack,.stack tbody,.stack tr,.stack td{display:block;width:100%}
-    .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-    .stack tbody tr{margin:0 0 .75rem;padding:.9rem 1rem;border:1px solid var(--tile-line);border-radius:16px;background:var(--tile)}
-    .stack tbody tr:nth-child(even){background:var(--tile)}
-    .stack td{padding:.35rem 0}
-    .stack td:first-child{font-family:'Anton',sans-serif;text-transform:uppercase;font-size:1.35rem;letter-spacing:.02em;font-weight:400;padding-top:0}
-    .stack td::before{content:attr(data-label);display:block;font-size:.65rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--text-3);margin-bottom:2px}
-    .stack td:first-child::before{display:none}
-    .stack-wrap{border:none;background:none;overflow:visible}
-  }
-
-  /* Haftalık gün kartı */
-  .day-card{display:flex;flex-direction:column;justify-content:space-between;gap:1.25rem;padding:1.25rem;border-radius:16px;background:var(--tile);border:1px solid var(--tile-line);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
-  .day-card:hover{transform:translateY(-4px);border-color:rgba(204,255,0,.5);box-shadow:0 10px 40px -10px rgba(204,255,0,.25)}
-  .day-card .gn{font-family:'Anton',sans-serif;font-size:1.75rem;line-height:2rem;color:#CCFF00;text-transform:uppercase}
-  .day-card .gt{font-family:'Anton',sans-serif;font-size:1.25rem;line-height:1.5rem;text-transform:uppercase;letter-spacing:.02em;margin-top:.35rem}
-  .day-link{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:44px;padding:0 .85rem;border-radius:8px;background:rgba(255,255,255,.06);font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:background .2s ease,color .2s ease}
-  .day-link:hover{background:rgba(255,255,255,.11);color:#CCFF00}
-  .day-link svg{width:16px;height:16px;color:#CCFF00;flex:none}
+  /* Yüzeyler */
+  .glass{background:rgba(20,20,26,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.1)}
+  .callout{background:var(--tile);border:1px solid var(--line);border-left:4px solid var(--volt);border-radius:var(--r);padding:12px 16px;margin:12px 0;color:var(--text-2)}
+  .callout p:first-child{margin-top:0}.callout p:last-child{margin-bottom:0}
+  .callout strong{color:var(--text)}
+  hr{border:0;border-top:1px solid var(--line);margin:20px 0}
 
   /* Navigasyon */
-  .nav-link{padding:.5rem .8rem;border-radius:8px;font-size:.8125rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#d1d5db;transition:color .2s ease,background .2s ease}
-  .nav-link:hover{color:#CCFF00}
-  .nav-link[aria-current="true"]{background:rgba(255,255,255,.07);color:#CCFF00;font-weight:700}
-  #mobile-menu{background:#0E0E12}
-  .mm-row{display:flex;align-items:center;gap:1rem;min-height:56px;padding:.35rem 0;border-bottom:1px solid rgba(255,255,255,.05)}
-  .mm-i{width:1.75rem;font-weight:700;font-size:.8rem;letter-spacing:.1em;color:#CCFF00;font-variant-numeric:tabular-nums}
-  .mm-t{flex:1;font-family:'Anton',sans-serif;font-size:1.75rem;line-height:2rem;text-transform:uppercase;letter-spacing:.01em}
-  .mm-row svg{width:20px;height:20px;color:var(--text-3)}
-  .mm-row:hover .mm-t,.mm-row:hover svg{color:#CCFF00}
+  .nav{position:sticky;top:0;z-index:50;height:var(--nav)}
+  .nav .wrap{height:100%;display:flex;align-items:center;gap:16px}
+  .brand{display:flex;align-items:center;gap:8px;font-family:'Anton',sans-serif;font-size:1.35rem;letter-spacing:.03em;text-transform:uppercase;color:var(--text);text-decoration:none;flex:none}
+  .brand i{width:10px;height:10px;border-radius:999px;background:var(--volt);box-shadow:0 0 12px var(--volt)}
+  .nav-links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{flex:none;padding:8px 10px;border-radius:8px;font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#d1d5db;text-decoration:none}
+  .nav-links a:hover{color:var(--volt);background:rgba(255,255,255,.05)}
+  @media(max-width:560px){.brand span{display:none}.nav .wrap{gap:8px}}
 
-  @media(prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
-    .tile:hover,.day-card:hover,.neon-btn:hover,.btn-glass:hover{transform:none}
+  /* Hero */
+  .hero{padding:28px 0 8px}
+  .hero-card{border-radius:24px;padding:24px;position:relative;overflow:hidden}
+  .hero-card::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:999px;background:rgba(204,255,0,.1);filter:blur(50px);pointer-events:none}
+  .hero p.lead{color:var(--text-2);max-width:40rem;font-size:1rem;margin-top:14px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  @media(min-width:768px){.hero-card{padding:44px}}
+
+  /* Bölümler */
+  .sec{padding:36px 0 8px}
+  .sec-head{margin-bottom:16px}
+  .sec-body h3,.sec-body h4{font-family:'Anton',sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.02em;font-size:1.25rem;margin:22px 0 8px}
+  .sec-body h4{font-size:1.05rem;color:var(--text-2)}
+  .sec-body ul,.sec-body ol{padding-left:1.25rem;margin:.4rem 0}
+  .sec-body li{margin:.25rem 0;color:var(--text-2)}
+  .sec-body li strong,.sec-body p strong{color:var(--text)}
+  .sec-body p{color:var(--text-2)}
+  details.sub{border:1px solid var(--line);border-radius:var(--r);background:var(--tile);margin:10px 0}
+  details.sub>summary{cursor:pointer;list-style:none;padding:14px 44px 14px 16px;position:relative;font-family:'Anton',sans-serif;text-transform:uppercase;letter-spacing:.02em;font-size:1.05rem}
+  details.sub>summary::-webkit-details-marker{display:none}
+  details.sub>summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--volt);font-family:'Inter';font-weight:700;font-size:1.2rem}
+  details.sub[open]>summary::after{content:"–"}
+  .sub-body{padding:0 16px 14px}
+
+  /* Tablo */
+  .tbl-wrap{overflow-x:auto;border-radius:var(--r);border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.02);margin:10px 0}
+  .tbl{width:100%;border-collapse:collapse;font-size:.85rem;color:#d1d5db}
+  .tbl thead tr{background:rgba(255,255,255,.05);text-align:left;color:#9ca3af;text-transform:uppercase;font-size:.68rem;letter-spacing:.08em}
+  .tbl th,.tbl td{padding:.7rem .85rem;vertical-align:top;text-align:left}
+  .tbl tbody tr{border-top:1px solid rgba(255,255,255,.05)}
+  .tbl tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+  .tbl td:first-child{color:var(--volt);font-weight:700}
+  @media(max-width:640px){
+    .tbl.stack,.stack tbody,.stack tr,.stack td{display:block;width:100%}
+    .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+    .stack tbody tr{padding:.6rem .85rem;border-top:1px solid var(--line)}
+    .stack td{padding:.2rem 0}
+    .stack td::before{content:attr(data-label);display:block;font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--text-3)}
   }
+
+  /* Gün seçici */
+  .tabs-bar{position:sticky;top:var(--nav);z-index:40;padding:10px 0;background:linear-gradient(var(--ink) 75%,rgba(11,11,15,0))}
+  .day-tabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+  .day-tab{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:58px;padding:8px 2px;border-radius:12px;border:1px solid var(--line);background:var(--tile);color:var(--text);cursor:pointer;font:inherit;transition:border-color .2s,background .2s}
+  .day-tab:hover{border-color:rgba(204,255,0,.45)}
+  .day-tab .dt-s{font-family:'Anton',sans-serif;font-size:1.05rem;letter-spacing:.03em;text-transform:uppercase;line-height:1.1}
+  .day-tab .dt-c{font-size:.62rem;font-weight:700;letter-spacing:.14em;color:var(--text-3)}
+  .day-tab .dt-today{position:absolute;top:-7px;left:50%;transform:translateX(-50%);font-size:.55rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:var(--volt);border:1px solid rgba(204,255,0,.4);border-radius:999px;padding:0 6px;line-height:13px}
+  .day-tab[aria-selected="true"]{background:var(--volt);border-color:var(--volt);color:var(--ink)}
+  .day-tab[aria-selected="true"] .dt-c{color:rgba(11,11,15,.7)}
+  @media(min-width:768px){.day-tab{min-height:66px}.day-tab .dt-s{font-size:1.3rem}}
+
+  .day-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:14px 0 6px}
+  .day-notes{margin:6px 0 4px;padding-left:1.1rem;color:var(--text-2);font-size:.9rem}
+  .blk{margin-top:20px}
+  .blk-t{display:flex;align-items:center;gap:.6rem;font-size:.7rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--volt);margin-bottom:8px}
+  .blk-t::before{content:"";width:8px;height:8px;background:var(--volt);box-shadow:0 0 8px var(--volt)}
+  .blk-note{font-size:.85rem;color:var(--text-3);margin:-2px 0 8px}
+  .daily{margin-top:24px}
+
+  /* Hareket kartı */
+  .ex-card{position:relative;border:1px solid var(--line);border-radius:var(--r);background:var(--tile);margin-bottom:8px;transition:border-color .2s}
+  .ex-card:hover{border-color:rgba(204,255,0,.35)}
+  .ex-card>details>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:start;padding:12px 56px 12px 12px}
+  .ex-card>details>summary::-webkit-details-marker{display:none}
+  .ex-id{min-width:36px;height:24px;padding:0 6px;border-radius:7px;background:rgba(204,255,0,.12);color:var(--volt);font-size:.72rem;font-weight:800;display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+  .ex-main{display:flex;flex-direction:column;gap:3px;min-width:0}
+  .ex-title{font-weight:600;font-size:.95rem;line-height:1.3}
+  .ex-en{font-size:.76rem;color:var(--text-3);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+  .ex-meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:.78rem;font-weight:700;color:var(--volt);font-variant-numeric:tabular-nums}
+  .ex-meta span+span::before{content:"·";margin-right:10px;color:var(--text-3)}
+  .ex-rir{font-size:.76rem;color:var(--text-2)}
+  .chev{width:18px;height:18px;margin-top:4px;fill:none;stroke:var(--text-3);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+  details[open]>summary .chev{transform:rotate(180deg);stroke:var(--volt)}
+  .done-btn{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:10px;border:1px solid var(--line-2);background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:2}
+  .done-btn svg{width:18px;height:18px;fill:none;stroke:var(--text-3);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+  .is-done{opacity:.6}
+  .is-done .done-btn{background:var(--volt);border-color:var(--volt)}
+  .is-done .done-btn svg{stroke:var(--ink)}
+  .is-done .ex-title{text-decoration:line-through;text-decoration-color:rgba(204,255,0,.6)}
+  .ex-body{padding:0 12px 14px;border-top:1px dashed var(--line)}
+  .fields{display:grid;grid-template-columns:1fr;gap:0 18px;margin:0}
+  .field{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.04)}
+  .field dt{font-size:.62rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--text-3);margin-bottom:3px}
+  .field dd{margin:0;font-size:.88rem;color:var(--text-2)}
+  .field dd p{margin:.2rem 0}
+  .field dd ul,.field dd ol{margin:.2rem 0;padding-left:1.1rem}
+  .field dd li{margin:.15rem 0}
+  .field dd strong{color:var(--text)}
+  @media(min-width:768px){.fields{grid-template-columns:1fr 1fr}.field.wide{grid-column:1/-1}}
+  .sec-body .ex-card .done-btn{display:none}
+  .sec-body .ex-card>details>summary{padding-right:12px}
+
+  /* Diyet */
+  .grid2{display:grid;gap:10px}
+  @media(min-width:768px){.grid2{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:repeat(3,1fr)}}
+  .stat{border:1px solid var(--line);border-radius:var(--r);background:var(--tile);padding:14px 16px}
+  .stat b{display:block;font-family:'Anton',sans-serif;font-size:1.8rem;font-weight:400;color:var(--volt);line-height:1.1}
+  .stat span{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--text-3)}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}
+  @media(min-width:768px){.stats{grid-template-columns:repeat(5,1fr)}}
+  .meal{border:1px solid var(--line);border-radius:var(--r);background:var(--tile);padding:14px 16px}
+  .meal h3{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:1.2rem;letter-spacing:.02em}
+  .meal h3 small{font-family:'Inter';font-size:.72rem;font-weight:700;color:var(--volt);letter-spacing:.06em}
+  .opt{display:grid;grid-template-columns:22px 1fr;gap:8px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:.88rem;color:var(--text-2)}
+  .opt:last-of-type{border-bottom:0}
+  .opt b{color:var(--volt)}
+  .meal .note{font-size:.78rem;color:var(--text-3);margin:.5rem 0 0}
+
+  footer{padding:40px 0 48px;color:var(--text-3);font-size:.8rem;text-align:center}
+
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
 </style>
 </head>
-<body class="grid-bg min-h-screen">
+<body>
 
-<!-- İkon sprite (harici ikon fontu yok) -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-  <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z"/><path d="M9 12l2.2 2.2L15.5 10"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
-</svg>
-
-<!-- NAVBAR -->
-<nav class="glass fixed top-0 inset-x-0 z-50" aria-label="Bölümler">
-  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-3">
-    <a href="#top" class="flex items-center gap-2 font-display text-2xl tracking-wide uppercase">
-      <span class="w-2.5 h-2.5 rounded-full bg-neon shadow-[0_0_12px_#CCFF00]"></span>
-      BURUNGUZ<span class="neon-text">GYM</span>
-    </a>
-    <div class="hidden lg:flex items-center gap-1">
-      <a href="#rehab" class="nav-link">Rehab</a>
-      <a href="#ust" class="nav-link">Üst</a>
-      <a href="#ergonomi" class="nav-link">Ergonomi</a>
-      <a href="#gym" class="nav-link">Salon</a>
-      <a href="#ev" class="nav-link">Ev</a>
-      <a href="#kondisyon" class="nav-link">Kondisyon</a>
-      <a href="#diyet" class="nav-link">Diyet</a>
-      <a href="#takviye" class="nav-link">Takviye</a>
-    </div>
-    <div class="flex items-center gap-2">
-      <a href="#rehab" class="btn btn-sm neon-btn hidden sm:inline-flex">Programı Aç</a>
-      <button id="menu-open" type="button" class="lg:hidden glass w-11 h-11 rounded-xl flex items-center justify-center" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobile-menu">
-        <svg width="22" height="22"><use href="#i-menu"/></svg>
-      </button>
-    </div>
-  </div>
-</nav>
-
-<!-- MOBİL TAM EKRAN MENÜ -->
-<div id="mobile-menu" class="hidden fixed inset-0 z-[60] flex-col overflow-y-auto" role="dialog" aria-modal="true" aria-label="Bölüm menüsü">
-  <div class="flex items-center justify-between px-5 h-16 shrink-0 border-b border-white/10">
-    <span class="flex items-center gap-2 font-display text-2xl tracking-wide uppercase">
-      <span class="w-2.5 h-2.5 rounded-full bg-neon shadow-[0_0_12px_#CCFF00]"></span>
-      BURUNGUZ<span class="neon-text">GYM</span>
-    </span>
-    <button id="menu-close" type="button" class="glass w-11 h-11 rounded-xl flex items-center justify-center" aria-label="Menüyü kapat">
-      <svg width="22" height="22"><use href="#i-close"/></svg>
-    </button>
-  </div>
-  <nav class="flex-1 px-5 py-6" aria-label="Bölüm listesi">
-    <a class="mm-row" href="#top"><span class="mm-i">01</span><span class="mm-t">Ana Sayfa</span><svg><use href="#i-chev"/></svg></a>
-    <a class="mm-row" href="#rehab"><span class="mm-i">02</span><span class="mm-t">Rehab</span><svg><use href="#i-chev"/></svg></a>
-    <a class="mm-row" href="#ust"><span class="mm-i">03</span><span class="mm-t">Üst Vücut</span><svg><use href="#i-chev"/></svg></a>
-    <a class="mm-row" href="#ergonomi"><span class="mm-i">04</span><span class="mm-t">Ergonomi</span><svg><use href="#i-chev"/></svg></a>
-    <a class="mm-row" href="#gym"><span class="mm-i">05</span><span class="mm-t">Salon</span><svg><use href="#i-chev"/></svg></a>
-    <a class="mm-row" href="#ev"><span class="mm-i">06</span><span class="mm-t">Ev</span><svg><use href="#i-chev"/></svg></a>
-    <a class="mm-row" href="#kondisyon"><span class="mm-i">07</span><span class="mm-t">Kondisyon</span><svg><use href="#i-chev"/></svg></a>
-    <a class="mm-row" href="#diyet"><span class="mm-i">08</span><span class="mm-t">Diyet</span><svg><use href="#i-chev"/></svg></a>
-    <a class="mm-row" href="#takviye"><span class="mm-i">09</span><span class="mm-t">Takviye</span><svg><use href="#i-chev"/></svg></a>
-  </nav>
-  <p class="shrink-0 px-5 py-5 border-t border-white/10 text-center text-xs text-gray-400">Bu plan tıbbi tedavinin yerine geçmez · ağrı/karıncalanma olursa dur, doktoruna danış.</p>
-</div>
-
-<!-- HERO -->
-<header id="top" class="pt-28 md:pt-32 pb-10 px-5">
-  <div class="max-w-6xl mx-auto">
-    <div class="glass rounded-3xl p-7 md:p-14 relative overflow-hidden">
-      <div class="absolute -right-10 -top-10 w-56 h-56 rounded-full bg-neon/10 blur-3xl"></div>
-      <p class="eyebrow mb-5 relative"><i class="sq"></i>Winter Arc · Dönüş Fazı</p>
-      <h1 class="d-xl text-6xl md:text-8xl leading-[0.95] relative" style="font-size:clamp(3.5rem,11vw,6.5rem);line-height:.95">
-        DÖNÜŞ<br><span class="neon-text">PROTOKOLÜ</span>
-      </h1>
-      <p class="mt-6 max-w-xl text-gray-300 text-lg relative">
-        Antrenman ortopedist onaylı — yavaş başla, kademeli ağırlaştır. Üst vücudu
-        Pull + Rehab önceliğiyle geri al, Push'u hafif tut; ergonomi artık tedavinin kendisi.
-      </p>
-      <div class="mt-7 flex flex-wrap gap-2.5 relative">
-        <span class="chip">2 salon günü</span>
-        <span class="chip">3 ev günü</span>
-        <span class="chip">günlük yürüyüş</span>
-        <span class="chip chip-volt"><i class="dot"></i>rehab 3-4×/hf</span>
-      </div>
-      <div class="mt-8 flex flex-wrap gap-3 relative">
-        <a href="#rehab" class="btn neon-btn">Rehab Bloğu</a>
-        <a href="#gym" class="btn btn-glass glass">Salon Programı</a>
-      </div>
-    </div>
+<header class="nav glass">
+  <div class="wrap">
+    <a href="#top" class="brand"><i></i>BURUNGUZ<b class="neon" style="font-weight:400">GYM</b></a>
+    <nav class="nav-links" aria-label="Bölümler">
+      <a href="#program">Program</a>
+      <a href="#kurallar">Kurallar</a>
+      <a href="#plan">Plan</a>
+      <a href="#opm">OPM</a>
+      <a href="#diyet">Diyet</a>
+      <a href="#takviye">Takviye</a>
+    </nav>
   </div>
 </header>
 
-<!-- SAFETY -->
-<section class="px-5 pb-4" aria-labelledby="guvenlik-baslik">
-  <div class="max-w-6xl mx-auto callout p-6 md:p-8">
-    <p id="guvenlik-baslik" class="eyebrow mb-4"><svg class="ic"><use href="#i-shield"/></svg>Güvenlik Kuralları</p>
-    <div class="grid md:grid-cols-2 gap-x-10 gap-y-3 text-sm md:text-[15px] text-gray-300 leading-relaxed">
-      <p class="bul">Antrenman <b class="text-white">ortopedist onaylı</b> → <b class="hl">yavaş başla</b>, kademeli ağırlaştır.</p>
-      <p class="bul">Öncelik <b class="text-white">Pull + Rehab</b>; Push hafif/yatay, <b class="hl">overhead press yok</b> (nüks etmesin).</p>
-      <p class="bul">Sağ el/önkol: yazılımcı tipi sinir sıkışması → <b class="hl">ergonomi artık tedavi</b> (önlem yoksa kalıcı olur).</p>
-      <p class="bul"><b class="text-white">Bilek nötr</b>, sağ ağır kavrama minimum, <b class="hl">çekişte strap</b>.</p>
-      <p class="bul">Hepsi hafif ve <b class="text-white">ağrısız</b>; <b class="hl">ağrı/karıncalanma olan hareketi bırak</b>.</p>
-      <p class="bul">Omurgaya ağır squat yok → <b class="hl">leg press</b> esas. Plank/şınav yok.</p>
-      <p class="bul">Skolyoz asimetrik drilleri <b class="hl">fizyoterapist</b> ayarlasın.</p>
-    </div>
-  </div>
-</section>
-
-<!-- REHAB -->
-<section id="rehab" class="px-5 py-8">
-  <div class="max-w-6xl mx-auto">
-    <div class="flex items-end justify-between mb-5 flex-wrap gap-3">
-      <div>
-        <p class="eyebrow mb-3"><i class="sq"></i>02 // Rehab</p>
-        <h2 class="h2">OMUZ · SKAPULAR · DURUŞ <span class="neon-text">REHAB</span></h2>
-      </div>
-      <span class="chip chip-volt"><i class="dot"></i>hafif · ağrısız · 3-4×/hf</span>
-    </div>
-    <div class="callout p-5 md:p-6 mb-5">
-      <p class="eyebrow mb-3"><svg class="ic"><use href="#i-shield"/></svg>Sağ Taraf Önceliği</p>
-      <p class="text-sm md:text-[15px] text-gray-300 leading-relaxed">Sağ arka omuz/kürek belirgin zayıf. Her hareketi <b class="text-white">önce zayıf sağdan</b> yap, solu ona eşitle (solu daha ağır/çok yapma). Sağın "hiç çalışmamış gibi yanması / gücünün bitmesi" = kasın nihayet devreye girmesi, <b class="hl">normal</b> — hafif tut, forma odaklan. Bu hafif skapular iş aynı zamanda <b class="text-white">sırt güçlendirmen</b>; ağır grip'li row/pulldown nöroloji sonrası.</p>
-    </div>
-    <div class="grid md:grid-cols-2 gap-5">
-      <div class="tile rounded-2xl p-6">
-        <div class="ex"><span class="n">Prone Y-T-W (ağırlıksız)<small>sağ zorsa +1 set</small></span><span class="v">2×8/harf</span></div>
-        <div class="ex"><span class="n">Band pull-apart / reverse fly<small>sağda kürekleri değdir</small></span><span class="v">2×15</span></div>
-        <div class="ex"><span class="n">Face pull (dış rotasyon)<small>sağ bitiyorsa yük düşür, +1 set</small></span><span class="v">2×12-15</span></div>
-      </div>
-      <div class="tile rounded-2xl p-6">
-        <div class="ex"><span class="n">Dış+iç rotasyon (dirsek 90°)<small>SAĞ 2-3 kg, tek kol, sağa +1 set</small></span><span class="v">2×12-15</span></div>
-        <div class="ex"><span class="n">Scapular wall slide<small>normal wall slide çok zorsa bunda kal</small></span><span class="v">2×10</span></div>
-        <div class="ex"><span class="n">Bird-dog<small>kolaysa dipte 2 sn beklet, yavaş tempo</small></span><span class="v">2×8/taraf</span></div>
-      </div>
-    </div>
-    <div class="callout p-5 mt-4 text-sm md:text-[15px] text-gray-300 leading-relaxed">
-      <b class="neon-text">Çakışma kuralı:</b> Pull + Rehab aynı gündeyse <b class="text-white">face pull ve reverse fly'ı iki kez yapma</b> — o gün Pull bloğundaki çalışma setleri sayılır; rehabda sadece band pull-apart (hafif ısınma) + Y-T-W + rotasyonlar + wall slide + bird-dog yap. Rehab + Push gününde (pull yok) tüm rehab bloğunu uygula.
-    </div>
-    <div class="grid md:grid-cols-2 gap-5 mt-5">
-      <div class="tile rounded-2xl p-5 no-lift">
-        <p class="text-sm text-gray-300">Bird-dog omuzu rahatsız ederse: <b class="text-white">yüzüstü çapraz kol+bacak kaldırma</b> (yük taşımadan).</p>
-      </div>
-      <div class="tile rounded-2xl p-5 no-lift">
-        <p class="text-sm text-gray-300"><b class="neon-text">Sonra eklenecek — bara asılma:</b> aktif/skapular (omuz kulağa gitmeden, sırttan tut). Nöroloji el/sinir temizleyince + omuz sağlamlaşınca <b class="text-white">5-10 sn kısa tutuşlarla</b> başla. Şimdi değil: grip + baş üstü yük sağ el/sinirini ve biceps tendonunu zorlar.</p>
-      </div>
-    </div>
-    <div class="tile rounded-2xl p-6 mt-5 no-lift">
-      <p class="eyebrow mb-3">Boyun / Duruş — hafif (MR: düzleşme var, bası yok)</p>
-      <div class="ex"><span class="n">Chin tuck (çene içeri, "çift gıdık")<small>2-3 sn tut</small></span><span class="v">2-3×10</span></div>
-      <div class="ex"><span class="n">Torasik ekstansiyon / mobilite<small>foam roller veya sandalyede</small></span><span class="v">2×8-10</span></div>
-      <div class="ex"><span class="n">Üst trapez / levator germe<small>gerginse</small></span><span class="v">2×20-30 sn/yan</span></div>
-      <p class="flex gap-3 text-sm text-gray-300 mt-4 pt-4 border-t border-white/10 leading-relaxed"><svg class="w-5 h-5 shrink-0 text-neon mt-0.5"><use href="#i-shield"/></svg><span>Hepsi hafif, nazik, ağrısız — <b class="text-white">agresif boyun yükü / çatlatma yok</b>. Boyun ağrısı veya el/parmak belirtisi tetiklenirse dur. Skapular işin (Y-T-W, face pull, wall slide) zaten boyun duruşunu destekliyor; <b class="hl">en büyük kaldıraç ergonomi</b>.</span></p>
-    </div>
-  </div>
-</section>
-
-<!-- UST VUCUT -->
-<section id="ust" class="px-5 py-8">
-  <div class="max-w-6xl mx-auto">
-    <div class="flex items-end justify-between mb-5 flex-wrap gap-3">
-      <div>
-        <p class="eyebrow mb-3"><i class="sq"></i>03 // Üst Vücut</p>
-        <h2 class="h2">ÜST VÜCUT <span class="neon-text">DÖNÜŞÜ</span></h2>
-      </div>
-      <span class="chip chip-volt"><i class="dot"></i>pull &gt; push · hafif başla</span>
-    </div>
-    <div class="callout p-5 md:p-6 mb-5">
-      <p class="text-sm md:text-[15px] text-gray-300 leading-relaxed">Basış (Push) omzu azdıran yön; arka omuz/kürek güçlenince impingement düzelir. O yüzden <b class="hl">Pull + Rehab öncelik</b>, Push hafif idame. Eski yükün <b class="text-white">~%50-60'ından başla</b>, RIR 2-3, hafta sorunsuzsa biraz ağırlaştır. <b class="hl">Bilek nötr + çekişte strap.</b></p>
-    </div>
-    <div class="grid md:grid-cols-2 gap-5">
-      <div class="tile rounded-2xl p-6">
-        <p class="eyebrow mb-3">Pull — Öncelik (bilek nötr + strap)</p>
-        <div class="ex"><span class="n">Chest-supported row (makine)</span><span class="v">3×10-12</span></div>
-        <div class="ex"><span class="n">Neutral lat pulldown (strap)</span><span class="v">3×10-12</span></div>
-        <div class="ex"><span class="n">Rear-delt reverse fly<small>sağa +1 set</small></span><span class="v">3×15</span></div>
-        <div class="ex"><span class="n">Face pull (dış rotasyon)<small>sağ öncelik</small></span><span class="v">2-3×15</span></div>
-        <div class="ex"><span class="n">Hammer curl<small>ŞİMDİLİK YOK (ulnar tuzak nöropatisi)</small></span><span class="v">—</span></div>
-      </div>
-      <div class="tile rounded-2xl p-6">
-        <p class="eyebrow mb-3">Push — Hafif İdame (overhead YOK)</p>
-        <div class="ex"><span class="n">Machine chest press<small>yatay, kontrollü ROM</small></span><span class="v">2-3×10-12</span></div>
-        <div class="ex"><span class="n">Incline machine press<small>hafif, ağrısızsa</small></span><span class="v">2×10-12</span></div>
-        <div class="ex"><span class="n">Lateral raise<small>hafif, omuz hizası, başparmak yukarı</small></span><span class="v">3×12-20</span></div>
-        <div class="ex"><span class="n">Triceps pushdown</span><span class="v">2×12-15</span></div>
-        <p class="flex gap-2.5 text-xs text-gray-400 mt-3 pt-3 border-t border-white/10 leading-relaxed"><svg class="w-4 h-4 shrink-0 text-neon"><use href="#i-shield"/></svg><span>Overhead/omuz press yok · derin fly yok · failure yok. Omuzda ağrı/sıkışma hissinde o hareketi kes.</span></p>
-      </div>
-    </div>
-
-    <h3 class="h3 mt-10 mb-4">Haftalık <span class="neon-text">Yapı</span></h3>
-    <div class="tile rounded-2xl p-4 md:p-5 mb-4 flex items-center gap-4 no-lift">
-      <span class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-neon shrink-0"><svg class="w-5 h-5"><use href="#i-shield"/></svg></span>
-      <p class="font-bold tracking-tight text-[15px] md:text-base">Pull 2× <span class="text-gray-500 font-normal">/</span> Rehab 3× <span class="text-gray-500 font-normal">/</span> Push 1× <span class="text-gray-500 font-normal">/</span> Legs 2× <span class="neon-text">+ günlük yürüyüş</span></p>
-    </div>
-    <ol class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4" aria-label="Haftalık program">
-      <li class="day-card">
-        <div><p class="gn">Gün 1</p><p class="gt">Pull + Rehab</p></div>
-        <div class="flex flex-col gap-1.5">
-          <a class="day-link" href="#rehab"><span>Rehab protokolü</span><svg><use href="#i-arrow"/></svg></a>
-          <a class="day-link" href="#ust"><span>Üst vücut dönüşü</span><svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </li>
-      <li class="day-card">
-        <div><p class="gn">Gün 2</p><p class="gt">Legs — Alt A</p></div>
-        <div class="flex flex-col gap-1.5">
-          <a class="day-link" href="#gym"><span>Salon programı</span><svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </li>
-      <li class="day-card">
-        <div><p class="gn">Gün 3</p><p class="gt">Rehab + hafif Push</p></div>
-        <div class="flex flex-col gap-1.5">
-          <a class="day-link" href="#rehab"><span>Rehab protokolü</span><svg><use href="#i-arrow"/></svg></a>
-          <a class="day-link" href="#ust"><span>Üst vücut dönüşü</span><svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </li>
-      <li class="day-card">
-        <div><p class="gn">Gün 4</p><p class="gt">Legs — Alt B</p></div>
-        <div class="flex flex-col gap-1.5">
-          <a class="day-link" href="#gym"><span>Salon programı</span><svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </li>
-      <li class="day-card">
-        <div><p class="gn">Gün 5</p><p class="gt">Pull + Rehab</p></div>
-        <div class="flex flex-col gap-1.5">
-          <a class="day-link" href="#rehab"><span>Rehab protokolü</span><svg><use href="#i-arrow"/></svg></a>
-          <a class="day-link" href="#ust"><span>Üst vücut dönüşü</span><svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </li>
-    </ol>
-    <p class="text-xs text-gray-400 mt-4 leading-relaxed">Az gün yaptığın hafta: önce <b class="text-gray-200">Rehab + Pull + Legs</b>; Push'u yer kalırsa ekle, atlarsan sorun değil.</p>
-  </div>
-</section>
-
-<!-- ERGONOMI -->
-<section id="ergonomi" class="px-5 py-8">
-  <div class="max-w-6xl mx-auto">
-    <div class="flex items-end justify-between mb-5 flex-wrap gap-3">
-      <div>
-        <p class="eyebrow mb-3"><i class="sq"></i>04 // Ergonomi</p>
-        <h2 class="h2">ERGONOMİ <span class="neon-text">/ ÖNLEM</span></h2>
-      </div>
-      <span class="chip chip-volt"><i class="dot"></i>bu artık tedavi</span>
-    </div>
-    <div class="callout p-5 md:p-6 mb-5">
-      <p class="text-sm md:text-[15px] text-gray-300 leading-relaxed">Nöroloji: yazılımcılarda yaygın bir sinir sıkışması — <b class="hl">önlem alınmazsa kalıcı olur.</b> Yani ergonomi "iyi olur" değil, tedavinin kendisi. Günlük sabit rutin.</p>
-    </div>
-    <div class="grid md:grid-cols-2 gap-5">
-      <div class="tile rounded-2xl p-6 text-sm md:text-[15px] text-gray-300 space-y-3 leading-relaxed">
-        <p class="bul"><b class="text-white">Bilek nötr</b> — ne yukarı ne aşağı bükük; klavye/mouse bileği düz tutacak yükseklikte.</p>
-        <p class="bul"><b class="text-white">Dirsek ~90-100°</b>, önkol desteğe yaslı; dirseği sert kenara dayama (bası sinire biner).</p>
-        <p class="bul">Mümkünse <b class="text-white">ergonomik/dikey mouse</b> + bilek destekli mousepad.</p>
-      </div>
-      <div class="tile rounded-2xl p-6 text-sm md:text-[15px] text-gray-300 space-y-3 leading-relaxed">
-        <p class="bul">Monitör <b class="text-white">göz hizasında</b> (boyun için de iyi).</p>
-        <p class="bul"><b class="text-white">30-40 dk'da bir mikro mola</b>: kalk, bileği + kolu salla, 1-2 dk.</p>
-        <p class="bul">Telefonu uzun süre bükük tutma; uykuda bileği/dirseği aşırı bükük yatma.</p>
-        <p class="bul"><b class="text-white">Atel (ulnar tuzak nöropatisi):</b> gece kesin tak, gündüz takabildiğin kadar. Dirseği kolçağa/masaya dayama — bası ulnar sinire biner. <b class="hl">Biceps curl tipi yüklü dirsek bükme YOK</b> (triceps/pull devam).</p>
-        <p class="bul">Fizyoterapist median sinir glide verirse yap.</p>
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-card glass">
+      <p class="eyebrow"><i class="sq"></i>Winter Arc · Hibrit Atletik Program</p>
+      <h1 class="display">WINTER<br><span class="neon">ARC</span></h1>
+      <p class="lead">Güç, hipertrofi, kondisyon, mobilite ve dövüşe hazırlık tek sistemde. Günü seç, hareketi aç: set, tekrar, kurulum, yapılış, progression hepsi kartın içinde.</p>
+      <div class="chips">
+        <span class="chip chip-volt"><span class="dot"></span>3 garanti + 2 opsiyonel gün</span>
+        <span class="chip">Karate Sal · Per</span>
+        <span class="chip">Blok 1 · Taban</span>
+        <span class="chip">2000-2200 kcal</span>
       </div>
     </div>
   </div>
-</section>
 
-<!-- GYM -->
-<section id="gym" class="px-5 py-8">
-  <div class="max-w-6xl mx-auto">
-    <div class="flex items-end justify-between mb-5 flex-wrap gap-3">
-      <div>
-        <p class="eyebrow mb-3"><i class="sq"></i>05 // Salon</p>
-        <h2 class="h2">SALONA <span class="neon-text">GİDEBİLİRSEN</span></h2>
-      </div>
-      <span class="chip chip-volt"><i class="dot"></i>haftada 2 (ops. 3)</span>
-    </div>
-    <div class="grid md:grid-cols-2 gap-5">
-      <div class="tile rounded-2xl p-6">
-        <p class="eyebrow mb-3">Gün A — Quad + Tek Taraflı + Tibialis</p>
-        <div class="ex"><span class="n">Leg Press<small>ayak aşağı/dar</small></span><span class="v">4×8-12</span></div>
-        <div class="ex"><span class="n">Bulgarian split squat / lunge</span><span class="v">3×10/bacak</span></div>
-        <div class="ex"><span class="n">Leg Extension</span><span class="v">3×12-15</span></div>
-        <div class="ex"><span class="n">Standing Calf</span><span class="v">4×12-15</span></div>
-        <div class="ex"><span class="n">Tibialis raise</span><span class="v">3×15-20</span></div>
-        <div class="ex"><span class="n">+ Rehab bloğu + core</span><span class="v">—</span></div>
-      </div>
-      <div class="tile rounded-2xl p-6">
-        <p class="eyebrow mb-3">Gün B — Posterior + Patlayıcılık</p>
-        <div class="ex"><span class="n">Hip Thrust</span><span class="v">3×10-12</span></div>
-        <div class="ex"><span class="n">Lying/Seated Leg Curl</span><span class="v">4×10-12</span></div>
-        <div class="ex"><span class="n">Step-up<small>2-3 sn kontrollü iniş, zayıf bacağa +1 set</small></span><span class="v">3×10/bacak</span></div>
-        <div class="ex"><span class="n">Hip Abduction</span><span class="v">3×12-15</span></div>
-        <div class="ex"><span class="n">Seated Calf</span><span class="v">4×12-15</span></div>
-        <div class="ex"><span class="n">Ops. pogo/box jump<small>DÜŞÜK &amp; kalite (tibialis azdırıyorsa bırak; önce tibialis raise)</small></span><span class="v">8-10 temas / 10-15 sn</span></div>
+  <!-- PROGRAM -->
+  <section id="program" class="sec" aria-labelledby="program-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><i class="sq"></i>01 // Program</p>
+        <h2 id="program-h" class="h2">Gün gün antrenman</h2>
       </div>
     </div>
-    <p class="text-xs text-gray-400 mt-3 leading-relaxed">Progresyon: tüm setlerde aralığın üstüne RIR 1-2'de ulaştın → ağırlık çık. Makine izolasyonlarda failure'a yaklaşabilirsin; leg press RIR 1-2.</p>
-  </div>
-</section>
+    <div class="tabs-bar">
+      <div class="wrap">
+        <div id="day-tabs" class="day-tabs" role="tablist" aria-label="Haftanın günleri"></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div id="day-panel" role="tabpanel" aria-live="polite"><p class="blk-note">Program yükleniyor…</p></div>
+    </div>
+  </section>
 
-<!-- EV -->
-<section id="ev" class="px-5 py-8">
-  <div class="max-w-6xl mx-auto">
-    <div class="flex items-end justify-between mb-5 flex-wrap gap-3">
-      <div>
-        <p class="eyebrow mb-3"><i class="sq"></i>06 // Ev</p>
-        <h2 class="h2">SALONA <span class="neon-text">GİDEMEZSEN</span></h2>
+  <!-- KURALLAR -->
+  <section id="kurallar" class="sec" aria-labelledby="kurallar-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><i class="sq"></i>02 // Kurallar</p>
+        <h2 id="kurallar-h" class="h2">Nasıl okunur · güvenlik</h2>
       </div>
-      <span class="chip chip-volt"><i class="dot"></i>ev · haftada 3 · 15-25 dk</span>
-    </div>
-    <div class="grid md:grid-cols-3 gap-5">
-      <div class="tile rounded-2xl p-6 md:col-span-2">
-        <p class="eyebrow mb-3">Bodyweight Alt Vücut + Core</p>
-        <div class="grid sm:grid-cols-2 gap-x-8">
-          <div>
-            <div class="ex"><span class="n">Vücut ağırlığı squat</span><span class="v">3×15-20</span></div>
-            <div class="ex"><span class="n">Split squat / hamle</span><span class="v">3×10-12/bacak</span></div>
-            <div class="ex"><span class="n">Tek bacak glute bridge</span><span class="v">3×12-15</span></div>
-          </div>
-          <div>
-            <div class="ex"><span class="n">Wall sit</span><span class="v">3×40 sn</span></div>
-            <div class="ex"><span class="n">Calf + Tibialis raise</span><span class="v">3×15-20</span></div>
-            <div class="ex"><span class="n">Core: bird-dog + dead bug + ters crunch</span><span class="v">3 set</span></div>
-          </div>
-        </div>
-      </div>
-      <div class="tile rounded-2xl p-6 flex flex-col justify-center">
-        <p class="eyebrow mb-3">Zorlaştırma</p>
-        <p class="text-sm text-gray-300 leading-relaxed">Ağırlık ekleyemediğin için <b class="text-white">tempo + tekrar + tek bacak</b> ile zorlaştır: yavaşlat, dipte 1-2 sn beklet, tek bacak varyanta geç.</p>
-        <p class="text-sm text-gray-300 mt-3">+ Rehab bloğunu buraya da ekle.</p>
+      <div id="kurallar-body" class="sec-body"></div>
+      <h3 class="h2" style="font-size:1.25rem;margin-top:22px">Ergonomi (sinir için günlük)</h3>
+      <div class="sec-body">
+        <ul>
+          <li><strong>Bilek nötr:</strong> klavye ve mouse bileği düz tutacak yükseklikte; mümkünse dikey mouse.</li>
+          <li><strong>Dirsek ~90-100°</strong>, önkol desteğe yaslı; dirseği sert kenara, kolçağa dayama.</li>
+          <li><strong>Monitör göz hizasında;</strong> 30-40 dk'da bir 1-2 dk mikro mola.</li>
+          <li>Telefonu uzun süre bükük dirsekle tutma; uykuda dirseği bükük yatma (atel).</li>
+        </ul>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- KONDISYON -->
-<section id="kondisyon" class="px-5 py-8 pb-12">
-  <div class="max-w-6xl mx-auto">
-    <div class="mb-5">
-      <p class="eyebrow mb-3"><i class="sq"></i>07 // Kondisyon</p>
-      <h2 class="h2">KONDİSYON <span class="neon-text">&amp; DÖVÜŞ</span></h2>
+  <!-- PLAN -->
+  <section id="plan" class="sec" aria-labelledby="plan-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><i class="sq"></i>03 // Plan</p>
+        <h2 id="plan-h" class="h2">Bloklar · testler · takip</h2>
+      </div>
+      <div id="plan-body" class="sec-body"></div>
     </div>
-    <div class="grid md:grid-cols-3 gap-5">
-      <div class="tile rounded-2xl p-6">
-        <p class="eyebrow mb-3">Yürüyüş</p>
-        <p class="text-sm md:text-[15px] text-gray-300 leading-relaxed">Günlük 55 dk / 11-16k adım = kardiyo + NEAT. Bu yeterli, ekstra kardiyoya gerek yok.</p>
-      </div>
-      <div class="tile rounded-2xl p-6">
-        <p class="eyebrow mb-3">Koşu</p>
-        <p class="text-sm md:text-[15px] text-gray-300 leading-relaxed">Banda binme (tibialis kramp). Dışarıda yürüyüşe 1-2 dk tempo artışı (walk-jog) ekle, kademeli.</p>
-      </div>
-      <div class="tile rounded-2xl p-6">
-        <p class="eyebrow mb-3">Dövüş</p>
-        <p class="text-sm md:text-[15px] text-gray-300 leading-relaxed">Tekme + ayak oyunu + mobilite. Gard gevşek, <b class="hl">yumruk yok</b> (omuz).</p>
-      </div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- DIYET -->
-<section id="diyet" class="px-5 py-8">
-  <div class="max-w-6xl mx-auto">
-    <div class="flex items-end justify-between mb-5 flex-wrap gap-3">
-      <div>
-        <p class="eyebrow mb-3"><i class="sq"></i>08 // Diyet</p>
-        <h2 class="h2">1 HAFTALIK <span class="neon-text">DİYET</span></h2>
+  <!-- OPM -->
+  <section id="opm" class="sec" aria-labelledby="opm-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><i class="sq"></i>04 // One Punch Man</p>
+        <h2 id="opm-h" class="h2">100 · 100 · 100 · 10 km</h2>
       </div>
-      <div class="flex flex-wrap gap-2">
-        <span class="chip chip-volt">~2300 kcal</span><span class="chip">170g protein</span>
-        <span class="chip">75g yağ</span><span class="chip">~210g carb</span><span class="chip">2.5-3 L su</span>
-      </div>
+      <div id="opm-body" class="sec-body"></div>
     </div>
-    <div class="callout p-5 mb-5 text-sm md:text-[15px] text-gray-300 leading-relaxed">
-      Aya'nın yapısı + yüksek protein ayarı. Her öğünde <b class="hl">A / B / C</b> alternatifinden birini seç
-      (ofiste dışarıda yersen B seçenekleri). Şekerli/gazlı yok (soda serbest), kızartma az.
-      Elinde olmayan bir şey olursa yaz — olanlardan ayarlarız.
-    </div>
+  </section>
 
-    <div class="grid md:grid-cols-2 gap-5">
-      <div class="tile rounded-2xl p-6">
-        <div class="flex items-center justify-between mb-4"><p class="eyebrow">Kahvaltı</p><span class="neon-text font-bold text-sm">~30g protein</span></div>
-        <p class="opt"><b>A</b><span>3 yumurta (omlet/haşlanmış) + 2 dilim beyaz peynir/süzme + salatalık-domates + 1 dilim tam tahıl ekmek + 5-6 zeytin</span></p>
-        <p class="opt"><b>B</b><span>3 yumurtalı menemen + süzme peynir + 1 dilim ekmek</span></p>
-        <p class="opt"><b>C</b><span>200g süzme/labne kâse + 2 ceviz + 1 meyve + 1 dilim ekmek</span></p>
-        <p class="text-xs text-gray-400 mt-3">Sucuk/hindi füme haftada 2-3, 2 dilim.</p>
+  <!-- DİYET -->
+  <section id="diyet" class="sec" aria-labelledby="diyet-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><i class="sq"></i>05 // Diyet</p>
+        <h2 id="diyet-h" class="h2">Yağ kaybı · kas koruma</h2>
       </div>
-      <div class="tile rounded-2xl p-6">
-        <div class="flex items-center justify-between mb-4"><p class="eyebrow">Ara Öğün 1</p><span class="neon-text font-bold text-sm">~15g protein</span></div>
-        <p class="opt"><b>A</b><span>1 kâse yoğurt + doğranmış meyve</span></p>
-        <p class="opt"><b>B</b><span>1 bardak kefir + 1 meyve</span></p>
-        <p class="opt"><b>C</b><span>1 kâse süzme yoğurt + 4 kuru kayısı</span></p>
+      <div class="stats">
+        <div class="stat"><b>~2200</b><span>kcal · antrenman günü</span></div>
+        <div class="stat"><b>~2000</b><span>kcal · dinlenme günü</span></div>
+        <div class="stat"><b>165 g</b><span>protein</span></div>
+        <div class="stat"><b>~60 g</b><span>yağ</span></div>
+        <div class="stat"><b>230 / 180 g</b><span>karb · antr. / dinl.</span></div>
       </div>
-      <div class="tile rounded-2xl p-6">
-        <div class="flex items-center justify-between mb-4"><p class="eyebrow">Öğle</p><span class="neon-text font-bold text-sm">~40g protein</span></div>
-        <p class="opt"><b>A</b><span>(ev) — 150-200g ızgara tavuk/köfte/balık + bol salata + 3-4 yk pirinç/bulgur</span></p>
-        <p class="opt"><b>B</b><span>(ofis) — ızgara tavuk dürüm (az lavaş) veya köfte porsiyon + salata (pilav az)</span></p>
-        <p class="opt"><b>C</b><span>75-100g ton balığı + bol salata + 2 wasa/karabuğday gevreği</span></p>
-        <p class="text-xs text-gray-400 mt-3">Ofiste döner/pilav yerine ızgara tercih et.</p>
+      <div class="callout">
+        <p><strong>Hedef:</strong> 89 → 75-77 kg, haftada 0,5-0,8 kg (haftalık tartı ortalaması). 2 hafta düşüş yoksa günde 150-200 kcal azalt (önce ekmek ya da akşam karbonhidratından 1-2 yk). 1300-1800 kcal'e inme: bu antrenman yükünde kas ve kuvvet kaybettirir.</p>
+        <p><strong>Antrenman günü:</strong> salon (A, B, C, D) ve karate günleri. <strong>Dinlenme günü:</strong> öğle ve akşam karbonhidratı 2 yk, Ara 2'de muz yok. Su 2,5-3 L. Şekerli/gazlı yok (soda serbest), kızartma yok, yemek başına en çok 1 yk zeytinyağı.</p>
       </div>
-      <div class="tile rounded-2xl p-6">
-        <div class="flex items-center justify-between mb-4"><p class="eyebrow">Ara 2 · Antrenman çevresi</p><span class="neon-text font-bold text-sm">~25g protein</span></div>
-        <p class="opt"><b>A</b><span>1 ölçek protein tozu + 1 muz</span></p>
-        <p class="opt"><b>B</b><span>1 bardak kefir + protein tozu</span></p>
-        <p class="opt"><b>C</b><span>1 kâse süzme yoğurt + meyve</span></p>
-        <p class="text-xs text-gray-400 mt-3">Antrenman öncesi: muz/kuru kayısı ön yakıt.</p>
+      <p class="sec-body" style="color:var(--text-2)">Her öğünde <strong>A / B / C</strong> seçeneklerinden birini seç (ofiste dışarıda yersen B).</p>
+
+      <div class="grid2">
+        <article class="meal">
+          <h3>Kahvaltı <small>~35 g protein</small></h3>
+          <div class="opt"><b>A</b><span>3 yumurta (omlet/haşlanmış) + 2 dilim beyaz peynir ya da 100 g lor + salatalık-domates + 1 dilim tam tahıl ekmek + 4 zeytin</span></div>
+          <div class="opt"><b>B</b><span>3 yumurtalı menemen (1 tatlı kaşığı yağ) + 100 g lor + 1 dilim ekmek</span></div>
+          <div class="opt"><b>C</b><span>250 g süzme yoğurt + 30 g yulaf + 1 meyve + 2 ceviz</span></div>
+          <p class="note">Sucuk / hindi füme haftada en çok 1-2 kez, 2 dilim.</p>
+        </article>
+        <article class="meal">
+          <h3>Ara öğün 1 <small>~15 g protein</small></h3>
+          <div class="opt"><b>A</b><span>200 g yoğurt + doğranmış meyve</span></div>
+          <div class="opt"><b>B</b><span>1 bardak kefir + 1 meyve</span></div>
+          <div class="opt"><b>C</b><span>150 g süzme yoğurt + 3 kuru kayısı</span></div>
+        </article>
+        <article class="meal">
+          <h3>Öğle <small>~40 g protein</small></h3>
+          <div class="opt"><b>A</b><span>(ev) 180-200 g ızgara tavuk/köfte/balık + bol salata + 3 yk pirinç/bulgur (dinlenme günü 2 yk)</span></div>
+          <div class="opt"><b>B</b><span>(ofis) ızgara tavuk dürüm yarım lavaşla ya da köfte porsiyon + salata; pilav en çok 3 yk</span></div>
+          <div class="opt"><b>C</b><span>1 kutu ton balığı (süzülmüş) + 1 haşlanmış yumurta + bol salata + 2 wasa</span></div>
+          <p class="note">Ofiste döner/pilav yerine ızgara.</p>
+        </article>
+        <article class="meal">
+          <h3>Ara 2 · antrenman çevresi <small>~30 g protein</small></h3>
+          <div class="opt"><b>A</b><span>1 ölçek protein tozu + 1 muz</span></div>
+          <div class="opt"><b>B</b><span>1 bardak kefir + 1 ölçek protein tozu</span></div>
+          <div class="opt"><b>C</b><span>200 g süzme yoğurt + 1 meyve</span></div>
+          <p class="note">Antrenmandan 1-2 saat önce ya da hemen sonra. Dinlenme günü muz yok.</p>
+        </article>
+        <article class="meal">
+          <h3>Akşam <small>~40 g protein</small></h3>
+          <div class="opt"><b>A</b><span>200 g tavuk/et/balık + sebze/salata + 3-4 yk pirinç/patates/bulgur (dinlenme günü 2 yk)</span></div>
+          <div class="opt"><b>B</b><span>8 yk etli sebze ya da etli kurubaklagil + 1 kâse cacık + bol salata</span></div>
+          <div class="opt"><b>C</b><span>200 g balık + bol yeşillik + 1 küçük patates</span></div>
+        </article>
+        <article class="meal">
+          <h3>Gece (acıkırsan) <small>~10 g protein</small></h3>
+          <div class="opt"><b>A</b><span>3 yk yoğurt + tarçın</span></div>
+          <div class="opt"><b>B</b><span>10 çiğ badem</span></div>
+          <div class="opt"><b>C</b><span>1 meyve (elma/muz)</span></div>
+        </article>
       </div>
-      <div class="tile rounded-2xl p-6">
-        <div class="flex items-center justify-between mb-4"><p class="eyebrow">Akşam</p><span class="neon-text font-bold text-sm">~45g protein</span></div>
-        <p class="opt"><b>A</b><span>200g tavuk/et/balık + sebze/salata + 3-4 yk karbonhidrat (pirinç/patates/bulgur)</span></p>
-        <p class="opt"><b>B</b><span>8 yk etli sebze/kurubaklagil + 1 kâse cacık + bol salata</span></p>
-        <p class="opt"><b>C</b><span>200g balık + bol yeşillik + az patates</span></p>
+
+      <h3 class="h2" style="font-size:1.25rem;margin:24px 0 8px">7 günlük varyasyon</h3>
+      <div class="tbl-wrap">
+        <table class="tbl stack">
+          <thead><tr><th>Gün</th><th>Kahvaltı</th><th>Öğle</th><th>Akşam</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Gün">Pzt · A</td><td data-label="Kahvaltı">A</td><td data-label="Öğle">Izgara tavuk + bulgur + salata</td><td data-label="Akşam">Et + sebze + 3-4 yk pirinç</td></tr>
+            <tr><td data-label="Gün">Sal · Karate</td><td data-label="Kahvaltı">B (menemen)</td><td data-label="Öğle">Ton balığı salata + wasa</td><td data-label="Akşam">Balık + patates + yeşillik</td></tr>
+            <tr><td data-label="Gün">Çar · B</td><td data-label="Kahvaltı">A</td><td data-label="Öğle">Köfte + salata + 3 yk pilav</td><td data-label="Akşam">Etli kurubaklagil + cacık</td></tr>
+            <tr><td data-label="Gün">Per · Karate</td><td data-label="Kahvaltı">C (süzme + yulaf)</td><td data-label="Öğle">Izgara tavuk dürüm (ofis) + salata</td><td data-label="Akşam">Tavuk + pirinç + sebze</td></tr>
+            <tr><td data-label="Gün">Cum · C</td><td data-label="Kahvaltı">A</td><td data-label="Öğle">Balık + salata + bulgur</td><td data-label="Akşam">Köfte + sebze yemeği</td></tr>
+            <tr><td data-label="Gün">Cmt · D</td><td data-label="Kahvaltı">B</td><td data-label="Öğle">Izgara tavuk/köfte + salata</td><td data-label="Akşam">Et + bulgur + cacık</td></tr>
+            <tr><td data-label="Gün">Paz · E/dinlenme</td><td data-label="Kahvaltı">A</td><td data-label="Öğle">Tavuk + 2 yk pilav + salata</td><td data-label="Akşam">Balık + bol yeşillik</td></tr>
+          </tbody>
+        </table>
       </div>
-      <div class="tile rounded-2xl p-6">
-        <div class="flex items-center justify-between mb-4"><p class="eyebrow">Gece (acıkırsan)</p><span class="neon-text font-bold text-sm">~10g protein</span></div>
-        <p class="opt"><b>A</b><span>3 yk yoğurt + tarçın / az pulbiber-limon</span></p>
-        <p class="opt"><b>B</b><span>10 çiğ badem</span></p>
-        <p class="opt"><b>C</b><span>1 meyve (muz/elma)</span></p>
+      <p class="blk-note">Genel bir çerçeve; diyetisyen takibinin yerine geçmez. Elinde olmayan bir şey olursa olanlardan ayarla.</p>
+    </div>
+  </section>
+
+  <!-- TAKVİYE -->
+  <section id="takviye" class="sec" aria-labelledby="takviye-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><i class="sq"></i>06 // Takviye</p>
+        <h2 id="takviye-h" class="h2">Zamanlama · hepsi yemekle</h2>
+      </div>
+      <div class="tbl-wrap">
+        <table class="tbl stack">
+          <thead><tr><th>Zaman</th><th>Takviye</th><th>Neden</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Zaman">Kahvaltı</td><td data-label="Takviye">Multivitamin · D3+K2 · Omega-3</td><td data-label="Neden">Yağda çözünenler yağlı öğünle emilir.</td></tr>
+            <tr><td data-label="Zaman">Öğle</td><td data-label="Takviye">Çinko</td><td data-label="Neden">Magnezyumdan ayrı; aç karına mide bulandırır.</td></tr>
+            <tr><td data-label="Zaman">Akşam</td><td data-label="Takviye">Ashwagandha</td><td data-label="Neden">Gevşeme ve uyku desteği.</td></tr>
+            <tr><td data-label="Zaman">Yatmadan</td><td data-label="Takviye">Magnezyum</td><td data-label="Neden">Uyku kalitesi; çinkodan ayrı.</td></tr>
+            <tr><td data-label="Zaman">Ops. · kış</td><td data-label="Takviye">C vitamini 200-500 mg</td><td data-label="Neden">Düzenli düşük doz; "yükleme" işe yaramaz.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout">
+        <p><strong>Dikkat:</strong> Çinko ile magnezyumu aynı anda alma. Günlük toplam çinko 40 mg'ı, D vitamini 4000 IU'yu (kan testi yoksa) geçmesin; multivitamin zaten çinko ve D içerir. Ashwagandha: tiroid ilacı ya da özel bir durum varsa önce doktora sor. En doğru doz için D ve çinkoyu kan değerine göre ayarla.</p>
       </div>
     </div>
+  </section>
 
-    <h3 class="h3 mt-10 mb-4">7 Günlük <span class="neon-text">Varyasyon</span></h3>
-    <div class="tbl-wrap">
-      <table class="tbl sticky-first min-w-[600px]">
-        <thead>
-          <tr><th scope="col">Gün</th><th scope="col">Kahvaltı</th><th scope="col">Öğle</th><th scope="col">Akşam</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Pzt</td><td>A</td><td>Izgara tavuk + bulgur + salata</td><td>Et + sebze + salata</td></tr>
-          <tr><td>Sal</td><td>B (menemen)</td><td>Ton balığı salata + wasa</td><td>Balık + patates + yeşillik</td></tr>
-          <tr><td>Çar</td><td>A</td><td>Köfte + salata + az pilav</td><td>Etli kurubaklagil + cacık</td></tr>
-          <tr><td>Per</td><td>C (süzme)</td><td>Izgara tavuk dürüm (ofis) + salata</td><td>Tavuk + pirinç + sebze</td></tr>
-          <tr><td>Cum</td><td>A</td><td>Balık + salata + bulgur</td><td>Köfte + sebze yemeği</td></tr>
-          <tr><td>Cmt</td><td>B</td><td>Izgara tavuk/köfte + salata</td><td>Et + bulgur + cacık</td></tr>
-          <tr><td>Paz</td><td>A</td><td>Tavuk + az pilav + salata</td><td>Balık + bol yeşillik</td></tr>
-        </tbody>
-      </table>
+  <!-- KAYNAKLAR -->
+  <section id="kaynaklar" class="sec" aria-label="Kaynaklar">
+    <div class="wrap">
+      <details class="sub">
+        <summary>Kaynaklar ve kanıt notları</summary>
+        <div id="kaynak-body" class="sub-body sec-body"></div>
+      </details>
     </div>
-    <p class="text-xs text-gray-400 mt-3 leading-relaxed">Ara öğünler her gün sabit: Ara 1 (yoğurt/kefir + meyve) · Ara 2 antrenman çevresi (protein tozu + muz) · Gece (yoğurt/badem). Günlük 2.5-3 L su, kahve 3-4 fincan.</p>
-    <p class="text-xs text-gray-400 mt-2 leading-relaxed">Not: Bu genel bir çerçeve, tıbbi/diyetisyen takibinin yerine geçmez. İmkân bulunca bir uzmana tekrar görün.</p>
-  </div>
-</section>
+  </section>
+</main>
 
-<!-- TAKVIYE -->
-<section id="takviye" class="px-5 py-8">
-  <div class="max-w-6xl mx-auto">
-    <div class="flex items-end justify-between mb-5 flex-wrap gap-3">
-      <div>
-        <p class="eyebrow mb-3"><i class="sq"></i>09 // Takviye</p>
-        <h2 class="h2">TAKVİYE <span class="neon-text">ZAMANLAMASI</span></h2>
-      </div>
-      <span class="chip chip-volt"><i class="dot"></i>hepsi yemekle</span>
-    </div>
-
-    <p class="text-sm md:text-[15px] text-gray-300 mb-5 max-w-3xl leading-relaxed">Aç karına (öğün <b class="text-white">öncesi</b>) alınacak takviyen yok — hepsi mide ve emilim için <b class="text-white">öğünle birlikte</b>, magnezyum ise <b class="hl">öğünden sonra / yatmadan</b>.</p>
-    <div class="tbl-wrap stack-wrap mb-5">
-      <table class="tbl stack md:min-w-[720px]">
-        <thead>
-          <tr><th scope="col">Zaman</th><th scope="col">Takviye</th><th scope="col">Öğüne göre</th><th scope="col">Neden</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="whitespace-nowrap" data-label="Zaman">Kahvaltı</td>
-            <td class="text-gray-200" data-label="Takviye">Multivitamin for men<br>D3+K2 damla<br>Omega-3 kapsül</td>
-            <td data-label="Öğüne göre">Öğünle birlikte<br><span class="text-gray-400 text-xs">yağlı öğün</span></td>
-            <td data-label="Neden">Yağda çözünür vitaminler yağla emilir; B grubu sabah enerji verir.</td>
-          </tr>
-          <tr>
-            <td class="whitespace-nowrap" data-label="Zaman">Öğle</td>
-            <td class="text-gray-200" data-label="Takviye">Zinc (L-OptiZinc)</td>
-            <td data-label="Öğüne göre">Öğünle birlikte</td>
-            <td data-label="Neden">Magnezyumdan ayrı (emilimde yarışır); aç karına mide bulandırır.</td>
-          </tr>
-          <tr>
-            <td class="whitespace-nowrap" data-label="Zaman">Akşam</td>
-            <td class="text-gray-200" data-label="Takviye">Ashwagandha</td>
-            <td data-label="Öğüne göre">Öğünle birlikte</td>
-            <td data-label="Neden">Gevşeme, kortizol ve uyku desteği; geç yatışında akşam mantıklı.</td>
-          </tr>
-          <tr>
-            <td class="whitespace-nowrap" data-label="Zaman">Yatmadan</td>
-            <td class="text-gray-200" data-label="Takviye">Magnesium (Ocean ExtraMag)</td>
-            <td data-label="Öğüne göre">Öğünden sonra / yatmadan</td>
-            <td data-label="Neden">Kas gevşemesi + uyku kalitesi. Çinkodan ayrı tutmak için gece.</td>
-          </tr>
-          <tr>
-            <td class="whitespace-nowrap" data-label="Zaman">Opsiyonel · kış</td>
-            <td class="text-gray-200" data-label="Takviye">Vitamin C (~200-500 mg)</td>
-            <td data-label="Öğüne göre">Öğünle birlikte<br><span class="text-gray-400 text-xs">sabah/öğle</span></td>
-            <td data-label="Neden">Düzenli düşük doz; "1 hafta yükleme" işe yaramaz (C depolanmaz).</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="callout p-6 text-sm md:text-[15px] text-gray-300 leading-relaxed">
-      <p class="eyebrow mb-4"><svg class="ic"><use href="#i-shield"/></svg>Dikkat</p>
-      <div class="space-y-2.5">
-        <p class="bul"><b class="text-white">Çinko + magnezyumu aynı anda alma</b> — emilimde yarışır. Öğle (çinko) / gece (magnezyum).</p>
-        <p class="bul"><b class="text-white">Multivitamin zaten çinko + D içerir.</b> Günlük toplam çinko 40 mg'ı, toplam D 4000 IU'yu (kan testi yoksa) geçmesin. Multivit çinkosu yüksekse standalone çinkoyu haftada 3-4 gün al.</p>
-        <p class="bul">Hepsini <b class="text-white">yemekle</b> al — aç karına çinko/omega mide bozar.</p>
-        <p class="bul">Ashwagandha: tiroid ilacı veya özel bir durumun varsa önce doktoruna sor.</p>
-        <p class="bul"><b class="text-white">Vitamin C:</b> 1 haftalık "yükleme" işe yaramaz — C suda çözünür, fazlası atılır, depolanmaz. Kışın istersen günde ~200-500 mg düzenli; &gt;1000 mg fazlası atılır, mide/ishal yapar. Multivitamininde zaten C var.</p>
-        <p class="bul">En doğru doz için D ve çinkoyu <b class="text-white">kan değerine</b> göre ayarlamak ideal.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="border-t border-white/10 px-5 py-10 mt-6">
-  <div class="max-w-6xl mx-auto flex flex-col items-center gap-3 text-center text-sm text-gray-400">
-    <p class="flex items-center gap-2 font-display text-xl tracking-wide text-white uppercase">
-      <span class="w-2 h-2 rounded-full bg-neon shadow-[0_0_10px_#CCFF00]"></span>BURUNGUZ<span class="neon-text">GYM</span>
-    </p>
-    <p>Bu plan tıbbi tedavinin yerine geçmez · ağrı/karıncalanma olursa dur, doktoruna danış.</p>
-  </div>
+<footer>
+  <div class="wrap">BURUNGUZ<span class="neon">GYM</span> · Bu plan tıbbi tedavinin yerine geçmez · ağrı ya da karıncalanma olursa dur, doktoruna danış.</div>
 </footer>
 
-<style>
-  /* Diyet A/B/C satırı */
-  .opt{display:grid;grid-template-columns:1.5rem 1fr;gap:.6rem;font-size:.875rem;line-height:1.5;color:#d1d5db;margin-bottom:.55rem}
-  .opt b{color:#CCFF00;font-weight:800}
-  @media(min-width:768px){.opt{font-size:.9rem}}
-</style>
-
-<script>
-(function () {
-  var menu = document.getElementById('mobile-menu');
-  var openBtn = document.getElementById('menu-open');
-  var closeBtn = document.getElementById('menu-close');
-
-  function setMenu(open) {
-    menu.classList.toggle('hidden', !open);
-    menu.classList.toggle('flex', open);
-    openBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    document.body.classList.toggle('menu-open', open);
-    (open ? closeBtn : openBtn).focus();
-  }
-  openBtn.addEventListener('click', function () { setMenu(true); });
-  closeBtn.addEventListener('click', function () { setMenu(false); });
-  menu.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.classList.contains('hidden')) setMenu(false); });
-  window.matchMedia('(min-width:1024px)').addEventListener('change', function (e) { if (e.matches && !menu.classList.contains('hidden')) setMenu(false); });
-
-  // Aktif bölüm: üst menüde işaretle
-  var links = {};
-  document.querySelectorAll('.nav-link').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-  var current = null;
-  function mark(id) {
-    if (current === id) return;
-    current = id;
-    Object.keys(links).forEach(function (k) {
-      if (k === id) links[k].setAttribute('aria-current', 'true'); else links[k].removeAttribute('aria-current');
-    });
-  }
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (en.isIntersecting) mark(en.target.id in links ? en.target.id : null); });
-    }, { rootMargin: '-35% 0px -60% 0px' });
-    document.querySelectorAll('header[id], section[id]').forEach(function (s) { io.observe(s); });
-  }
-})();
-</script>
-
+<script src="js/program.js"></script>
 </body>
 </html>
