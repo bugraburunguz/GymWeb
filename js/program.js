@@ -18,9 +18,12 @@
         { t: 'Alt bacak', ids: ['A7', 'A8'] },
         { t: 'Core', ids: ['A9', 'A10'] }
       ] },
-    { key: 'sal', short: 'Sal', name: 'Salı', code: 'K', title: 'Karate', status: 'Karate', dur: '+10 dk ev',
-      notes: ['Salon yok. Karate öncesi ya da akşam evde 10 dk mobilite.'],
-      blocks: [{ t: 'Evde mobilite (10 dk)', ids: ['M1', 'M7'] }] },
+    { key: 'sal', short: 'Sal', name: 'Salı', code: 'K', title: 'Karate', status: 'Karate ya da alternatif', dur: '+10 dk ev',
+      notes: ['Karate varsa: öncesinde ya da akşam evde 10 dk mobilite.', 'Karate yoksa: aşağıdaki alternatif seans (~50 dk). Ağır bacak, plyo, interval ekleme; dün A, yarın B var.'],
+      blocks: [
+        { t: 'Evde mobilite (10 dk)', ids: ['M1', 'M7'] },
+        { t: 'Karate yoksa', ids: ['K1', 'D1'], note: 'K1 15 dk + D1 bisiklet Zone 2 25-30 dk.' }
+      ] },
     { key: 'car', short: 'Çar', name: 'Çarşamba', code: 'B', title: 'Üst vücut — çekiş öncelikli', status: 'Garanti', dur: '~80 dk',
       notes: ['Önce 5 dk bisiklet, sonra prehab.', 'Çekiş setleri itiş setlerinin ~1,5-2 katı.'],
       blocks: [
@@ -31,9 +34,12 @@
         { t: 'Grip', ids: ['B7', 'B8'] },
         { t: 'Koşu', ids: ['D3'], note: 'Bulunduğun yürü-koş aşamasının tamamı (koşu bandı ya da park).' }
       ] },
-    { key: 'per', short: 'Per', name: 'Perşembe', code: 'K', title: 'Karate', status: 'Karate', dur: '+10 dk ev',
-      notes: ['Salon yok. Karate öncesi ya da akşam evde 10 dk mobilite.'],
-      blocks: [{ t: 'Evde mobilite (10 dk)', ids: ['M2', 'M5'] }] },
+    { key: 'per', short: 'Per', name: 'Perşembe', code: 'K', title: 'Karate', status: 'Karate ya da alternatif', dur: '+10 dk ev',
+      notes: ['Karate varsa: öncesinde ya da akşam evde 10 dk mobilite.', 'Karate yoksa: aşağıdaki alternatif seans (~50 dk). Ağır bacak, plyo, interval ekleme; yarın C var.'],
+      blocks: [
+        { t: 'Evde mobilite (10 dk)', ids: ['M2', 'M5'] },
+        { t: 'Karate yoksa', ids: ['K1', 'D1'], note: 'K1 15 dk + D1 bisiklet Zone 2 25-30 dk.' }
+      ] },
     { key: 'cum', short: 'Cum', name: 'Cuma', code: 'C', title: 'Tüm vücut + rotasyon + OPM', status: 'Garanti', dur: '~75 dk',
       notes: ['Perşembe karate olduğu için alt vücut A gününden hafif (RIR 2-3).', 'Bu hafta sadece 3 gün gidebildiysen sonuna 20 dk bisiklet Zone 2 (D1) ekle.'],
       blocks: [

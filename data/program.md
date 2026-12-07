@@ -33,9 +33,9 @@
 | Gün | Seans | Durum | Süre |
 |---|---|---|---|
 | Pzt | **A — Alt vücut kuvvet + power** | Garanti | ~75 dk |
-| Sal | Karate (+ evde 10 dk mobilite, §6 M1+M7) | — | — |
+| Sal | Karate (+ evde 10 dk mobilite, §6 M1+M7); karate yoksa K1 + D1 | — | ~50 dk |
 | Çar | **B — Üst vücut, çekiş öncelikli + yürü-koş** | Garanti | ~80 dk |
-| Per | Karate (+ evde 10 dk mobilite, §6 M2+M5) | — | — |
+| Per | Karate (+ evde 10 dk mobilite, §6 M2+M5); karate yoksa K1 + D1 | — | ~50 dk |
 | Cum | **C — Tüm vücut + rotasyon + OPM özgüllüğü** | Garanti | ~75 dk |
 | Cmt | **D — Kondisyon + alt vücut mobilite seansı** | Opsiyonel 4. gün | ~70 dk |
 | Paz | **E — Üst vücut hipertrofi** ya da dinlenme / Maçka'da hafif yürüyüş | Opsiyonel 5. gün | ~45 dk |
@@ -779,6 +779,32 @@ Interval ile power aynı güne konmuyor; ağır alt vücut (A) ile 4×4 arasınd
 - **Progression:** Daha uzak atış mesafesi (aynı top) → 4-6 kg top alırsan 3×5.
 - **Regression:** Yarım dönüş, daha yavaş.
 - **Alternatif:** Landmine 180 hızlı (C1).
+
+### Karate yoksa (Salı / Perşembe alternatifi)
+
+Karateye gidemediğin Salı ya da Perşembe: K1 (15 dk) + D1 bisiklet Zone 2 (25-30 dk) + o günün 10 dk mobilitesi. Toplam ~50-55 dk; salonda ya da evde/parkta.
+Neden hafif: Salı A (ağır bacak) ile B arasında, Perşembe B ile C arasında. Ağır bacak, plyo ya da interval eklenmez; karatenin yerini tutan şey tekme becerisi + aerobik iş.
+
+### K1. Shadow Kicking Technique Rounds
+- **Hareket adı:** Shadow Kicking Technique Rounds (gölge tekme + ayak oyunu)
+- **Hedef:** Karate yapılmayan günde tekme tekniğini ve ayak oyununu korumak; yorgunluk biriktirmeden beceri tekrarı. Mobilite seansında kazanılan açıyı tekmede kullanmak.
+- **Set sayısı:** 4 raunt
+- **Tekrar sayısı / süre:** 3 dk raunt (~15 dk)
+- **Dinlenme:** 45-60 sn
+- **Yoğunluk:** RPE 5-6; hız değil temiz teknik. Raunt sonunda nefes nefese kalmıyorsun.
+- **Ekipman:** Tatami ya da boş alan, ayna (varsa); ev de olur
+- **Kurulum:**
+  - Gard pozisyonu, ayaklar omuzdan biraz geniş, ağırlık ayak önlerinde.
+  - Yumruk yasağı sürerken eller gardda kalır.
+- **Yapılışı:**
+  1. Raunt 1: ayak oyunu (ileri-geri, yana çıkış, açı değiştirme).
+  2. Raunt 2: ön tekme ve yan tekme, her tekmede 1 sn uçta tut (M7 ile bağlantı), iki taraf eşit.
+  3. Raunt 3: roundhouse ve düşük tekme, kontrollü geri çekiş.
+  4. Raunt 4: kombinasyonlar (ayak oyunu + 2-3 tekme), akıcı tempo.
+- **Dikkat edilmesi gerekenler:** Tekme yüksekliğini zorlamak yok; ısınmadan yüksek tekme atma (önce M1+M7). Sağdan başla, iki taraf eşit tekrar. Tekme kalitesi düşerse raunt biter.
+- **Progression:** 4 raunt temiz → raunt başına son 30 sn biraz daha hızlı (RPE 6-7) → mini bant ayak bileklerinde (sadece raunt 1).
+- **Regression:** 3 raunt × 2 dk, tutuşlu yavaş tekmeler.
+- **Alternatif:** Karate kata / temel teknik çalışması aynı süre ve yoğunlukta.
 
 ### Alt vücut mobilite seansı (M1-M8)
 

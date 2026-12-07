@@ -12,7 +12,7 @@ const { parseProgram, SCHEDULE, FIELDS, renderMarkdown } = require('../js/progra
 test('program.md: 53 hareket, her biri 13 alanın tamamıyla', () => {
   const p = parseProgram(md);
   const ids = Object.keys(p.exercises);
-  assert.strictEqual(ids.length, 53);
+  assert.strictEqual(ids.length, 54);
   assert.strictEqual(FIELDS.length, 13);
   for (const id of ids) {
     for (const f of FIELDS) {
@@ -28,6 +28,15 @@ test('haftalık plan: 7 gün, referans verilen her hareket var', () => {
     for (const block of day.blocks) {
       for (const id of block.ids) assert.ok(p.exercises[id], `${day.key}: ${id} yok`);
     }
+  }
+});
+
+test('karate günleri: karate yoksa alternatif seans (K1 + bisiklet Zone 2)', () => {
+  for (const key of ['sal', 'per']) {
+    const day = SCHEDULE.find(d => d.key === key);
+    const alt = day.blocks.find(b => /karate yoksa/i.test(b.t));
+    assert.ok(alt, `${key}: alternatif blok yok`);
+    assert.ok(alt.ids.includes('K1') && alt.ids.includes('D1'), `${key}: K1 ve D1 olmalı`);
   }
 });
 
