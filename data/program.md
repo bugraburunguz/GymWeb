@@ -10,12 +10,12 @@
 - **RPE:** 1-10 zorluk. RPE 8 ≈ RIR 2.
 - **Tempo `3-1-1-0`:** iniş 3 sn – altta 1 sn – kalkış 1 sn – üstte 0 sn.
 - **"Sağdan başla":** Tek taraflı her harekette önce zayıf sağ taraf; sol taraf sağın tekrar sayısını geçmez.
-- **Başlangıç yükü kuralı:** Ayrı bir alışma haftası yok; ilk seanstan normal başla. Bildiğin hareketlerde şu anki yükünden (lat pulldown 55 kg, leg press 100 kg, dumbbell row 15 kg), yeni hareketlerde ilk setlerde hedef tekrarda **RIR 2-3** olacak yükü bulup başla.
+- **Yük kuralı:** Kartlardaki "Güncel" yükler 2. haftanın kayıtlarından (3. hafta için). Bir hareket kartta yazandan kolay geliyorsa Progression satırına göre artır; yeni harekette ilk setlerde hedef tekrarda **RIR 2-3** olacak yükü bul.
 - **Kanıt etiketi:** Kaynağı olan kararlar §10'da. *Uygulama pratiği* yazan yerler kanıtla değil, yaygın koçluk uygulamasıyla verildi.
 
 ### Dirsek kuralları (her gün geçerli)
 
-1. Doğrudan curl yok. Chin-up (avuç içi sana dönük) yok.
+1. Ağır curl, supinasyonlu (avuç yukarı) curl ve preacher curl yok; chin-up (avuç içi sana dönük) yok. Tek istisna hafif hammer curl, yalnız B9'daki doz ve durdurma kurallarıyla.
 2. Çekişlerde pronasyon (avuç aşağı) ya da nötr tutuş.
 3. Dirsek bükülü pozisyonda **izometrik bekleme yok** (row'un üstünde bekleme yok, bükülü kolla asılı kalma yok).
 4. Önkol plank'larında dirseğin ucuna değil önkola yüklen; altına minder kat.
@@ -41,13 +41,16 @@
 | Paz | **E — Üst vücut hipertrofi** ya da dinlenme / Maçka'da hafif yürüyüş | Opsiyonel 5. gün | ~45 dk |
 
 - **Sadece 3 gün gidebildiysen:** A, B, C. B'nin sonundaki yürü-koş zaten var; C'nin sonuna 20 dk bisiklet Zone 2 (D1) ekle.
-- **Günlük:** 55 dk yürüyüş (NEAT ve aerobik taban) devam.
+- **Günlük adım:** Taban 8 bin, hedef 10 bin. Ofis günlerinde iş yolundaki ~4 km yürüyüş bunu karşılıyor; evde kalınan günlerde 2 × 20 dk yürüyüş ya da (karate yoksa) K1 + D1 seansı.
 - **Seans akışı (A, B, C, E):** 5 dk bisiklet → §2 prehab bloğu (10-12 dk) → power → ana kuvvet → yardımcı → core/grip → (koşu/bisiklet).
 
 ### Kalori ve beslenme (Aşama 3'te onaylanan)
 
 - 2000-2200 kcal ile başla, protein 160-170 g.
-- Hedef: haftalık ortalama tartıda 0,5-0,8 kg kayıp. 2 hafta kayıp yoksa 150-200 kcal düş.
+- Hedef: haftalık ortalama tartıda 0,5-0,8 kg kayıp.
+- Ölçüm: her sabah tuvaletten sonra tartı, haftalık ortalamaya bak; haftada bir göbek hizasından bel çevresi.
+- Karar kuralı: haftalık ortalama 0,3 kg'dan az düştüyse ve bel değişmediyse önce adım tabanını tamamla; ertesi hafta da aynıysa 150-200 kcal düş.
+- Ofiste öğün kaçarsa akşam karbonhidratını azalt, ama antrenman günü akşam karbonhidratını tamamen kesme.
 - 1300-1800 kcal yok: bu yükte kas ve kuvvet kaybı riski yüksek (Garthe 2011, §10).
 
 ---
@@ -71,7 +74,7 @@ Prone arm-and-leg opening (yüzüstü kol-bacak açma) ayrıca yok: P1-P2 ve cor
 - **Set sayısı:** 2
 - **Tekrar sayısı / süre:** 10-12
 - **Dinlenme:** 30-45 sn
-- **Yoğunluk:** 1-2 kg, RIR 3-4, tempo 2-1-2-1 (yukarıda 1 sn sık)
+- **Yoğunluk:** Güncel: 3 kg (2 kg çok kolaylaştı). RIR 3, tempo 2-1-2-1 (yukarıda 1 sn sık)
 - **Ekipman:** 2 dumbbell (1-3 kg), mat
 - **Kurulum:**
   - Gövde: yüzüstü, alın havlu ya da yoga bloğunda (boyun nötr, kafayı kaldırma).
@@ -107,23 +110,23 @@ Prone arm-and-leg opening (yüzüstü kol-bacak açma) ayrıca yok: P1-P2 ve cor
 - **Regression:** Engelsiz prone Y; ya da ağırlıksız, başparmak yukarı.
 - **Alternatif:** Eğimli bench'e (30-45°) göğüs dayalı Y raise.
 
-### P3. Yan yatış havlu destekli dumbbell hareketi (hocanın hareketi)
-- **Hareket adı:** Kesin İngilizce adını bilmiyorum; tarif ettiğin şekliyle "Side-Lying Towel-Supported Shoulder & Elbow Extension" diye adlandırıyorum (tanımlayıcı ad, standart ad değil).
-- **Hedef:** Muhtemelen arka deltoid, triceps uzun başı ve kürek kemiği stabilizasyonu; sağ arka omuzun kontrolü.
-- **Set sayısı:** 2
-- **Tekrar sayısı / süre:** 10-12 (sadece sağ, ya da sağ 2 set / sol 1 set)
+### P3. Yan yatış havlu destekli triceps ekstansiyonu (hocanın hareketi)
+- **Hareket adı:** Side-Lying Towel-Supported Triceps Extension (tanımlayıcı ad; yan yatış triceps ekstansiyonunun hocanın varyantı)
+- **Hedef:** Triceps (uzun baş dahil) ve üst kol sabit kalırken sağ arka omzun stabilizasyonu.
+- **Set sayısı:** 2 (sağ +1 set olabilir)
+- **Tekrar sayısı / süre:** 12-15
 - **Dinlenme:** 30-45 sn
-- **Yoğunluk:** 1-3 kg, RIR 3, tempo 2-0-2-1
+- **Yoğunluk:** Güncel: 3 kg × 10 kolay → 4 kg ya da 3 kg × 15. RIR 2-3, tempo 2-0-1-1
 - **Ekipman:** Dumbbell, havlu, mat
 - **Kurulum:**
   - Sol yanına yat, sağ omuz üstte.
   - Havlu: sağ koltuk altında (hocanın kurduğu şekilde).
-  - Başlangıç: el sırta doğru, dirsek ~45°.
-- **Yapılışı:** Hocanın gösterdiği gibi: dirseği açarak (≈180°'ye doğru) dumbbell'ı tavana doğru kaldır, kontrollü geri dön.
-- **Dikkat edilmesi gerekenler:** Hocanın gösterdiği pozisyonu bozma; ben hareketi görmeden açıyı değiştirmiyorum. Dirsek ucu yere ya da sert yüzeye basmasın (dirsek kuralı). Omuz önünde batma olursa ROM'u kısalt.
-- **Progression:** 12 temiz tekrar ve hareket sonunda sağ omuzda kontrol kaybı yok → +0,5-1 kg.
-- **Regression:** Ağırlıksız ya da yarım ROM.
-- **Alternatif:** Cable Reverse Fly (E4), tek kol, hafif.
+  - Üst kol gövde boyunca sırtta sabit; dirsek 90° bükülü, dumbbell başlangıçta sırtın arkasında.
+- **Yapılışı:** Üst kol yerinden oynamadan dirseği tam açarak (≈180°) dumbbell'ı kaldır; 2 sn'de 90°'ye geri dön. Hareket yalnız dirsekten.
+- **Dikkat edilmesi gerekenler:** Dirsek kuralı: 90°'den fazla bükülü pozisyonda bekleme yok; dirsek ucu sert yüzeye basmasın. Üst kol öne kayarsa omuz devreye giriyor, yükü azalt. Omuz önünde batma olursa ROM'u kısalt.
+- **Progression:** 2×15 temiz, üst kol sabit → +1 kg.
+- **Regression:** Daha hafif ya da yarım ROM (90° → 135°).
+- **Alternatif:** Rope Triceps Pushdown (E5), hafif.
 
 ### P4. Side-Lying External Rotation
 - **Hareket adı:** Side-Lying Dumbbell External Rotation
@@ -131,7 +134,7 @@ Prone arm-and-leg opening (yüzüstü kol-bacak açma) ayrıca yok: P1-P2 ve cor
 - **Set sayısı:** 2 (sağ +1 set)
 - **Tekrar sayısı / süre:** 12-15
 - **Dinlenme:** 30 sn
-- **Yoğunluk:** Sağ 2-3 kg, RIR 2-3, tempo 2-1-2-0
+- **Yoğunluk:** Güncel: sağ 3 kg (ilk haftalardaki sıkışma hissi geçti). RIR 2-3, tempo 2-1-2-0
 - **Ekipman:** Dumbbell, katlanmış havlu
 - **Kurulum:**
   - Çalışan kol üstte; dirsek 90°, dirsekle gövde arasına katlanmış havlu (rulo).
@@ -148,13 +151,13 @@ Prone arm-and-leg opening (yüzüstü kol-bacak açma) ayrıca yok: P1-P2 ve cor
 - **Set sayısı:** 2
 - **Tekrar sayısı / süre:** 10-15
 - **Dinlenme:** 30-45 sn
-- **Yoğunluk:** RIR 3, üst noktada 1-2 sn "itme"
-- **Ekipman:** Uzun ya da mini bant (sırtın üstünden, uçlar avuç içinde), mat
+- **Yoğunluk:** RIR 3, üst noktada 1-2 sn "itme". Güncel: ince bant ya da bantsız; kalın bant fazla geldi
+- **Ekipman:** İnce uzun ya da mini bant (sırtın üstünden, uçlar avuç içinde), mat
 - **Kurulum:**
   - Blok 1: dizler yerde ya da eller bench'te (eğimli).
   - Eller omuz altında, dirsekler kilitli değil ama düz.
 - **Yapılışı:** Dirsekleri bükmeden kürek kemiklerini birbirine yaklaştır (göğüs hafif iner), sonra yeri iterek kürekleri aç; sırt hafif kubbeleşir. Üstte 1-2 sn it.
-- **Dikkat edilmesi gerekenler:** Omuzlar kulağa kalkmasın. Bel çökmesin. Omuz önünde sıkışma hissi olursa eğimli varyanta dön.
+- **Dikkat edilmesi gerekenler:** Arka kol (triceps) yoruluyorsa dirsekle itiyorsun: dirsekler düz kalsın, hareket yalnız kürek kemiğinden gelsin. Omuzlar kulağa kalkmasın. Bel çökmesin. Omuz önünde sıkışma hissi olursa eğimli varyanta dön.
 - **Progression:** Bench'te 15 temiz tekrar → yerde dizler üstü → tam şınav pozisyonu → daha kalın bant.
 - **Regression:** Duvarda (wall push-up plus).
 - **Alternatif:** Cable serratus punch: makara göğüs hizasında, düz kolla öne uzanma (yumruk değil, sadece kürek kemiği uzanması).
@@ -171,7 +174,7 @@ Prone arm-and-leg opening (yüzüstü kol-bacak açma) ayrıca yok: P1-P2 ve cor
   - Duvara dön; önkolların dış kenarları duvarda, dirsekler omuz hizasında, ~90°.
   - Mini bant bileklerde, bileği hafif dışarı açarak bandı gergin tut.
 - **Yapılışı:** Önkolları duvarda yukarı kaydır, kolları "Y"ye açarak uzat; en üstte kolları duvardan 2-3 cm kaldır (lift-off), 1 sn tut, kontrollü in.
-- **Dikkat edilmesi gerekenler:** Bel kavisi artmasın (kaburgalar aşağı). Omuz kulağa kalkıyorsa yükseklik fazla, ağrısız aralıkta kal.
+- **Dikkat edilmesi gerekenler:** Bel kavisi artmasın (kaburgalar aşağı). Omuz kulağa kalkıyorsa yükseklik fazla, ağrısız aralıkta kal. B gününde P4'ten sonra sağ arka omuz çok yoruluyorsa P6'yı P4'ten önce yap.
 - **Progression:** 10 temiz tekrar lift-off ile → daha sert bant ya da üstte 3 sn.
 - **Regression:** Bantsız; ya da lift-off'suz.
 - **Alternatif:** Foam roller wall slide (önkollar rulonun üstünde).
@@ -197,7 +200,7 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
 - **Dikkat edilmesi gerekenler:** Tibialis gerginliğin var: ertesi sabah tibialis sertliği 3/10'u geçerse bir hafta temas sayısını sabit tut. Sesli, topuklu iniş = yorgunluk, seti kes.
 - **Progression:** 3×10 temiz ve ertesi gün tibialis ≤3/10 → 3×15 → 4×15 → Blok 2'de tek bacak pogo 3×8/bacak. Temas sayıları *uygulama pratiği*.
 - **Regression:** Ankle hops yerinde (daha alçak) ya da 2 ayak calf raise hızlı tempo.
-- **Alternatif:** İp atlama 3×30 sn.
+- **Alternatif:** İp atlama. Güncel: pogo çok kolaylaştığı için yerine ip atlama 3×30 sn aralıksız; ertesi sabah tibialis rahatsa 3×45 sn.
 
 ### A2. Countermovement Jump — Stick Landing
 - **Hareket adı:** Countermovement Jump (stick landing)
@@ -212,7 +215,7 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
   - Kollar yukarıda başla.
 - **Yapılışı:** Kolları geriye savururken hızlıca çömel (çeyrek-yarım squat), kolları öne-yukarı savurarak dikey sıçra. İnişte ayak önü-sonra topuk, dizler ayak parmağı yönünde, kalça geride; 2 sn "yapışık" kal.
 - **Dikkat edilmesi gerekenler:** İnişte diz içe çökmesin (valgus). İniş sesliyse yükseklik değil kalite hedefin.
-- **Progression:** 3×3 temiz iniş → Blok 2: Box Jump (kutu ~40-50 cm, inişi kutunun üstünde; kutudan in, atlama).
+- **Progression:** Güncel: hocayla dönüşlü sıçrama (havada 90-180° dönüp kontrollü iniş) yapılıyor, devam. 3×3 temiz iniş → Blok 2: Box Jump (kutu ~40-50 cm, inişi kutunun üstünde; kutudan in, atlama).
 - **Regression:** Squat jump (çömelmiş pozisyondan) daha düşük çabayla; ya da sadece iniş drili (step'ten in, yapış).
 - **Alternatif:** Dumbbell (5-10 kg) jump squat, Blok 2+.
 
@@ -222,7 +225,7 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
 - **Set sayısı:** 3 (+2 ısınma seti)
 - **Tekrar sayısı / süre:** 6-8
 - **Dinlenme:** 2-3 dk
-- **Yoğunluk:** RIR 3 (Blok 1), tempo 3-1-1-0
+- **Yoğunluk:** Güncel: 62,5-65 kg (60 kg'da 3×8 rahat). RIR 3 (Blok 1), tempo 3-1-1-0
 - **Ekipman:** Barbell + rack (güvenlik pimleri squat derinliğinin biraz altında)
 - **Kurulum:**
   - Bar: trapezin üstünde (high-bar); tutuş omuzdan 1-1,5 avuç geniş, bilek nötr.
@@ -241,14 +244,14 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
 - **Set sayısı:** 3
 - **Tekrar sayısı / süre:** 8-10
 - **Dinlenme:** 2 dk
-- **Yoğunluk:** RIR 3, tempo 3-0-1-0
+- **Yoğunluk:** Güncel: 55-60 kg (50 kg zorlamadı). RIR 3, tempo 3-0-1-0
 - **Ekipman:** Barbell (rack'ten kalça yüksekliğinden al)
 - **Kurulum:**
   - Tutuş: çift pronasyon (iki avuç aşağı), omuz genişliği. Kavrama setten önce bitiyorsa strap kullan (grip'i ayrıca çalışıyoruz).
   - Ayaklar: kalça genişliği, parmaklar ileri.
   - Dizler: 15-20° bükülü, hareket boyunca sabit.
 - **Yapılışı:** Kalçayı geriye iterek gövdeyi öne eğ; bar uylukların ve kaval kemiğinin üstünde kayar. Hamstring gerildiği ve pelvis nötr kaldığı en alt noktada (genelde dizin altı – kaval ortası) dur, kalçayı öne iterek kalk.
-- **Dikkat edilmesi gerekenler:** Bel yuvarlanmasın, bar vücuttan uzaklaşmasın. Boyun nötr (yere 1-2 m ileriye bak, başı kaldırma).
+- **Dikkat edilmesi gerekenler:** Ayaklar set boyunca sabit, yük iki ayakta eşit. Bel yuvarlanmasın, bar vücuttan uzaklaşmasın. Boyun nötr (yere 1-2 m ileriye bak, başı kaldırma).
 - **Progression:** 3×10 RIR 3 temiz → +5 kg, 8'den yeniden.
 - **Regression:** Dumbbell RDL ya da tek bacak destekli (kickstand) RDL.
 - **Alternatif:** 45° hiperekstansiyon (varsa) ya da cable pull-through.
@@ -259,7 +262,7 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
 - **Set sayısı:** 3/bacak
 - **Tekrar sayısı / süre:** 8-10/bacak
 - **Dinlenme:** Bacaklar arası 30-45 sn, setler arası 90 sn
-- **Yoğunluk:** RIR 2-3, tempo 3-1-1-0
+- **Yoğunluk:** Güncel: 2 × 12,5 kg (2 × 10 kg kontrollü geçti). RIR 2-3, tempo 3-1-1-0
 - **Ekipman:** 2 dumbbell, flat bench
 - **Kurulum:**
   - Arka ayak: bench'te ayak üstü (bağcıklar bench'te).
@@ -267,7 +270,7 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
   - Gövde: hafif öne eğik (~10-20°) → gluteus ağırlıklı; dik → quadriceps ağırlıklı. Burada hafif eğik.
   - Dumbbell'lar yanlarda.
 - **Yapılışı:** Arka diz yere yaklaşana kadar dik in, ön ayağın ortasından iterek kalk. Sağdan başla.
-- **Dikkat edilmesi gerekenler:** Ön diz içe kaçmasın. Pelvis öne-arkaya dönmesin. Grip yetmezse tek dumbbell goblet pozisyonu.
+- **Dikkat edilmesi gerekenler:** Ön diz içe kaçmasın. Pelvis öne-arkaya dönmesin. Sağ ayak arkadayken denge zorlanıyorsa ayakları biraz daha geniş (ray gibi, aynı çizgide değil) koy. Grip yetmezse tek dumbbell goblet pozisyonu.
 - **Progression:** 3×10/bacak RIR 2 → +2-2,5 kg/el.
 - **Regression:** Arka ayak yerde split squat ya da destek için Smith barına tutun.
 - **Alternatif:** Reverse lunge (dumbbell).
@@ -278,7 +281,7 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
 - **Set sayısı:** 3
 - **Tekrar sayısı / süre:** 10-12
 - **Dinlenme:** 90 sn
-- **Yoğunluk:** RIR 1-2 (makine izolasyonu, güvenle zorlanabilir), tempo 2-0-1-1
+- **Yoğunluk:** Güncel: 50 kg zorlamadı; son tekrarlar zorlayana kadar artır. RIR 1-2 (makine izolasyonu, güvenle zorlanabilir), tempo 2-0-1-1
 - **Ekipman:** Oturarak leg curl makinesi
 - **Kurulum:**
   - Diz ekseni makine dönme ekseninde.
@@ -296,7 +299,7 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
 - **Set sayısı:** 3/bacak
 - **Tekrar sayısı / süre:** 10-15/bacak
 - **Dinlenme:** 45-60 sn
-- **Yoğunluk:** RIR 2, tempo 2-2-1-1 (altta 2 sn germe)
+- **Yoğunluk:** Güncel: zorlamıyor; elde dumbbell ile ve altta 2 sn beklemeyle yap. RIR 2, tempo 2-2-1-1 (altta 2 sn germe)
 - **Ekipman:** Step ya da plaka (topuk boşta), dumbbell
 - **Kurulum:**
   - Ayak önü basamağın kenarında, topuk boşta.
@@ -314,7 +317,7 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
 - **Set sayısı:** 3
 - **Tekrar sayısı / süre:** 15-25
 - **Dinlenme:** 45 sn
-- **Yoğunluk:** RIR 2, tempo 1-1-2-0, son tekrarlarda "yanma" normal
+- **Yoğunluk:** Güncel: 3×15 yapılıyor → 3×20 ya da topuklar duvardan biraz daha uzak. RIR 2, tempo 1-1-2-0, son tekrarlarda "yanma" normal
 - **Ekipman:** Duvar; ilerledikçe ayaklar arasında dumbbell ya da bant
 - **Kurulum:**
   - Sırt ve kalça duvarda, topuklar duvardan 30-50 cm uzakta (uzaklaştıkça zorlaşır).
@@ -325,47 +328,46 @@ Sıra: 5 dk bisiklet → P1, P2, P5 → A1-A2 (power) → A3-A6 (kuvvet) → A7-
 - **Regression:** Topuklar duvara daha yakın, ya da oturarak ağırlıksız.
 - **Alternatif:** Bant ile oturarak dorsifleksiyon (bant sabit bir yere bağlı).
 
-### A9. Copenhagen Plank (kısa kaldıraç)
-- **Hareket adı:** Copenhagen Adductor Plank (short lever)
+### A9. Copenhagen Plank (uzun kaldıraç)
+- **Hareket adı:** Copenhagen Adductor Plank (long lever)
 - **Hedef:** Adductor kuvveti (kasık sakatlığı önlemede RCT kanıtı var: Harøy 2019) ve yanal core (anti-lateral flexion); tekmede bacak kontrolü.
 - **Set sayısı:** 2/taraf
-- **Tekrar sayısı / süre:** 15-20 sn/taraf
+- **Tekrar sayısı / süre:** 10-15 sn/taraf
 - **Dinlenme:** 30-45 sn
-- **Yoğunluk:** RPE 6-7
+- **Yoğunluk:** RPE 7. Güncel: kısa kaldıraç hiç zorlamadığı için uzun kaldıraca geçildi.
 - **Ekipman:** Flat bench, katlanmış minder
 - **Kurulum:**
-  - Yan plank pozisyonu; üstteki bacağın **dizi** bench üstünde (kısa kaldıraç).
+  - Yan plank pozisyonu; uzun kaldıraç: üstteki bacağın **ayak bileği** bench üstünde, diz düz.
   - Alttaki bacak bench'in altında, serbest.
   - Destek: önkol, altında katlanmış minder; ağırlık önkolun ortasında, dirsek ucunda değil.
 - **Yapılışı:** Üst bacağın bench'e bastırarak kalçayı kaldır, vücut düz bir çizgi; alt bacağı bench'e yaklaştırmaya çalış. Süreyi tut.
 - **Dikkat edilmesi gerekenler:** Dirsek kuralı: dirsek ucuna yük binerse ya da 4.-5. parmakta his olursa düz kol (el ile) versiyona geç. Kalça düşmesin.
-- **Progression:** 2×20 sn temiz → 3×20 sn → uzun kaldıraç (ayak bileği bench'te) 2×10 sn.
-- **Regression:** Yan plank dizler üstü + üst bacakla bench'e bastırma.
+- **Progression:** 2×15 sn temiz → 2×20 sn → 3×20 sn → üstte alt bacağı bench'e değdirip indirme (dinamik), 2×6-8/taraf.
+- **Regression:** Kısa kaldıraç (diz bench'te) 2×20-30 sn.
 - **Alternatif:** Cable hip adduction (makara ayak bileğinde, ayakta).
 
-### A10. RKC Plank
-- **Hareket adı:** RKC Plank (hard-style plank)
-- **Hedef:** Anti-extension; lumbopelvik kontrol. Kısa ve yüksek gerginlikli olduğu için uzun plank'tan verimli (*uygulama pratiği*).
+### A10. Body Saw
+- **Hareket adı:** Body Saw (RKC plank'tan ilerleme)
+- **Hedef:** Anti-extension; lumbopelvik kontrol. Kaldıraç uzadıkça karın yükü artar; RKC plank artık zorlamadığı için onun ilerlemesi.
 - **Set sayısı:** 3
-- **Tekrar sayısı / süre:** 10-20 sn
-- **Dinlenme:** 45 sn
-- **Yoğunluk:** RPE 7-8 (tam gövde gerginliği)
-- **Ekipman:** Mat, katlanmış minder
+- **Tekrar sayısı / süre:** 8-10 (ileri-geri = 1)
+- **Dinlenme:** 45-60 sn
+- **Yoğunluk:** RPE 7-8, yavaş (2 sn geri, 2 sn ileri)
+- **Ekipman:** Mat, katlanmış minder, ayakların altına havlu ya da slider (kaygan zeminde)
 - **Kurulum:**
-  - Önkol plank; dirsekler omzun biraz önünde, eller yumruk ama kavrama hafif.
-  - Ayaklar kalça genişliğinde.
-  - Önkol altında minder, ağırlık önkol ortasında.
-- **Yapılışı:** Kalçayı sık, kaburgaları pelvise doğru çek (hafif posterior tilt), dirsekleri ayaklara doğru "çekiyormuş" gibi gerginlik yarat. Kısa nefeslerle tut.
-- **Dikkat edilmesi gerekenler:** Bel çökmesin. Dirsek kuralı: dirsek ucuna yüklenme; belirti olursa düz kol plank.
-- **Progression:** 3×20 sn tam gerginlik → body saw (ayaklar havlu üstünde kayarak) ya da ab rollout (barbell ile, dizler yerde).
-- **Regression:** Normal plank 3×30 sn ya da dizler yerde RKC.
-- **Alternatif:** Dead bug 3×8/taraf.
+  - Önkol plank; dirsekler omuz altında, önkol altında minder, ağırlık önkol ortasında.
+  - Ayak uçları havlunun üstünde.
+- **Yapılışı:** RKC gerginliğini kur (kalça sıkı, kaburgalar aşağı), sonra omuzlardan gövdeyi geriye it; dirsekler omzun önüne geçerken bel çökmesin. Kontrollü geri çek.
+- **Dikkat edilmesi gerekenler:** Bel kavislenmeye başladığı noktada geri dön; ROM o nokta. Dirsek kuralı: dirsek ucuna yüklenme; belirti olursa düz kol plank.
+- **Progression:** 3×10 tam kontrol → daha uzun ROM → ab rollout (barbell ile, dizler yerde) 3×6-8.
+- **Regression:** RKC plank 3×20 sn.
+- **Alternatif:** Dizler yerde barbell rollout 3×6-8 (kısa ROM).
 
 ---
 
 ## 4. Gün B — Üst vücut, çekiş öncelikli (Çarşamba)
 
-Sıra: 5 dk bisiklet → P1, P3, P4, P6 → B1-B3 (çekiş) → B4-B5 (itiş) → B6 (core) → B7-B8 (grip) → D3 yürü-koş: o haftaki mevcut aşamanın tamamı (koşu bandı ya da park).
+Sıra: 5 dk bisiklet → P1, P3, P4, P6 → B1-B3 (çekiş) → B4-B5 (itiş) → B9 (hafif hammer curl) → B6 (core) → B7-B8 (grip) → D3 yürü-koş: o haftaki mevcut aşamanın tamamı (koşu bandı ya da park).
 Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
 
 ### B1. Smith Machine Inverted Row (hocanın hareketi)
@@ -374,7 +376,7 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
 - **Set sayısı:** 3
 - **Tekrar sayısı / süre:** 8-12
 - **Dinlenme:** 90-120 sn
-- **Yoğunluk:** RIR 2-3, tempo 2-0-1-1 (üstte bekleme yok, dirsek kuralı)
+- **Yoğunluk:** Güncel: 3×10 kontrollü → barı bir delik indir. RIR 2-3, tempo 2-0-1-1 (üstte bekleme yok, dirsek kuralı)
 - **Ekipman:** Smith machine
 - **Kurulum:**
   - Bar yüksekliği: Blok 1'de kalça-göbek hizası (gövde yerle ~30-45° açı). Bar alçaldıkça zorlaşır.
@@ -389,22 +391,22 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
 - **Alternatif:** Barbell'i rack'e kur, aynı hareket.
 
 ### B2. Archer Row (hocanın hareketi)
-- **Hareket adı:** Archer Inverted Row (Smith bar)
+- **Hareket adı:** Archer Row (cable, hocanın kurulumu)
 - **Hedef:** Tek taraflı çekiş kuvveti ve sağ-sol dengesi; gövde dönmeye direnirken (anti-rotation) sağ kürek kemiğinin kontrolü.
 - **Set sayısı:** 3/taraf (sağdan başla)
-- **Tekrar sayısı / süre:** 6-10/taraf
+- **Tekrar sayısı / süre:** 8-10/taraf
 - **Dinlenme:** Taraflar arası 30 sn, setler arası 90 sn
-- **Yoğunluk:** RIR 2-3, tempo 2-0-1-1
-- **Ekipman:** Smith machine
+- **Yoğunluk:** Güncel: 7,5 kg ile 3×8-10 (5 kg'da sağ kol 3×10 tamamlandı). RIR 2-3, tempo 2-0-1-1
+- **Ekipman:** Cable, tek tutamak
 - **Kurulum:**
-  - Bar B1'den bir-iki delik yüksek.
-  - Çeken el: omuz altında, pronasyon.
-  - Yardımcı el: bar üzerinde geniş açıda, kol düz; sadece denge ve gerektiği kadar yardım.
-- **Yapılışı:** Çeken taraf göğsünü bara doğru çeker, yardımcı kol düz kalır ve bar boyunca kayabilir. Gövde dönmesin, iki omuz bara paralel kalsın.
-- **Dikkat edilmesi gerekenler:** Yardımcı kolun bükülmesi = hareket iki kollu row'a dönüyor; yükü azalt. Sağ tarafın tekrar sayısı solu belirler.
-- **Progression:** 3×10/taraf, gövde dönmeden → barı alçalt; sonra yardımcı kol daha az bastırır.
-- **Regression:** Barı yükselt; ya da tek kol cable row (diz çökerek).
-- **Alternatif:** Tek kol dumbbell row (bench destekli), C5'e benzer.
+  - Hocanın gösterdiği cable kurulumu; tek kol çeker, diğer kol denge için düz uzanır.
+  - Çeken elde pronasyon ya da nötr tutuş (dirsek kuralı).
+  - Gövde makaraya dönük, kalça ve omuzlar kare.
+- **Yapılışı:** Önce kürek kemiğini geri al, sonra dirseği kaburgalara doğru çek; beklemeden 2 sn'de kolu tam uzatarak bırak. Gövde dönmesin.
+- **Dikkat edilmesi gerekenler:** Gövde makaraya doğru dönüyorsa yük fazla. Sağ tarafın tekrar sayısı solu belirler.
+- **Progression:** 3×10/taraf, gövde dönmeden → +2,5 kg (ya da makinenin en küçük adımı).
+- **Regression:** Daha hafif ya da diz çökerek tek kol cable row.
+- **Alternatif:** Smith barında archer inverted row; ya da tek kol dumbbell row (bench destekli), C5'e benzer.
 
 ### B3. Neutral-Grip Lat Pulldown
 - **Hareket adı:** Neutral-Grip Lat Pulldown
@@ -412,7 +414,7 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
 - **Set sayısı:** 3
 - **Tekrar sayısı / süre:** 8-12
 - **Dinlenme:** 90-120 sn
-- **Yoğunluk:** RIR 2 (55 kg ile başla; iyi his veren yük bu), tempo 2-0-1-1
+- **Yoğunluk:** Güncel: 65 kg; 3×12'ye ulaşınca 70 kg (60-65 kg'da 3×10 yapıldı, sırt daha iyi hissediliyor). RIR 2, tempo 2-0-1-1
 - **Ekipman:** Lat pulldown, V-tutamak ya da geniş paralel (nötr) tutamak
 - **Kurulum:**
   - Diz pedi uylukları sıkı tutsun.
@@ -441,7 +443,7 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
 - **Dikkat edilmesi gerekenler:** Derin fly gibi açma yok. Sağ omuz önünde batma olursa ROM'u kısalt ya da açıyı düşür.
 - **Progression:** 3×12 RIR 2 → +2-2,5 kg/el.
 - **Regression:** Daha düşük açı ya da kısmi ROM; ya da şınav (C4).
-- **Alternatif:** Smith incline press.
+- **Alternatif:** Smith incline press. Hocanın önerdiği cable fly bir haftalık değişiklikti; ana press bu hareket, çünkü şınav ve OPM için itiş kuvveti lazım.
 
 ### B5. Half-Kneeling Landmine Press
 - **Hareket adı:** Half-Kneeling Single-Arm Landmine Press
@@ -449,14 +451,14 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
 - **Set sayısı:** 3/kol (sağdan başla)
 - **Tekrar sayısı / süre:** 8-10/kol
 - **Dinlenme:** Kollar arası 30 sn, setler arası 90 sn
-- **Yoğunluk:** RIR 2-3, tempo 2-0-1-1
+- **Yoğunluk:** Güncel: bar + 10 kg plaka; iki tarafta 3×10 temiz olunca +2,5 kg. RIR 2-3, tempo 2-0-1-1
 - **Ekipman:** Landmine + barbell, minder
 - **Kurulum:**
   - Yarım diz çökme: itiş yapan kolun tarafındaki diz yerde (minder altında), öbür ayak önde.
   - Barbell ucu omuz önünde, avuç bara sarılı (nötr tutuş).
   - Gövde dik, kalça sıkılı (yerdeki dizin tarafındaki kalça).
 - **Yapılışı:** Barı yukarı-ileri it, en sonda omzu kulağa kaldırmadan kolu biraz daha uzat (serratus). 2 sn'de omuz önüne geri getir.
-- **Dikkat edilmesi gerekenler:** Bel kavislenip geriye yatma yok. Omuzda ağrı = ROM'u kısalt.
+- **Dikkat edilmesi gerekenler:** Bel kavislenip geriye yatma yok. Omuzda ağrı = ROM'u kısalt. Sol tarafta denge zorlanıyorsa ön ayağı biraz yana aç; yükü denge oturana kadar artırma.
 - **Progression:** 3×10 RIR 2 → plaka ekle (+2,5 kg) → ayakta landmine press → Blok 3'te dumbbell seated overhead press (ağrısızsa).
 - **Regression:** Sadece bar (ağırlıksız).
 - **Alternatif:** Eğimli bench'te (60°) tek kol dumbbell press.
@@ -467,7 +469,7 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
 - **Set sayısı:** 3/taraf
 - **Tekrar sayısı / süre:** 10/taraf, öne uzanmada 2 sn bekle
 - **Dinlenme:** 30-45 sn
-- **Yoğunluk:** RPE 7
+- **Yoğunluk:** Güncel: 30-40 kg kolay → split stance'e geç ya da öne uzanmada 3 sn bekle. RPE 7
 - **Ekipman:** Cable, tek tutamak
 - **Kurulum:**
   - Makara göğüs yüksekliğinde.
@@ -499,10 +501,10 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
 ### B8. Plate Pinch Hold
 - **Hareket adı:** Single-Hand Plate Pinch Hold
 - **Hedef:** Pinch grip ve parmak kuvveti; el başına ayrı test.
-- **Set sayısı:** 2/el
+- **Set sayısı:** 2/el (sol el +1 set, sağ-sol eşitlenene kadar)
 - **Tekrar sayısı / süre:** 15-30 sn/el
 - **Dinlenme:** 45-60 sn
-- **Yoğunluk:** RPE 7; tutabildiğin sürenin ~%70'i
+- **Yoğunluk:** Güncel: 2 × 10 kg; sağ ~30 sn, sol 15-20 sn. Burada zayıf taraf sol, önce sol el. RPE 7; tutabildiğin sürenin ~%70'i
 - **Ekipman:** 2 plaka (düz yüzeyleri dışa bakacak şekilde)
 - **Kurulum:**
   - İki plaka (ör. 2×5 kg, sonra 2×10 kg) birleşik, düz yüzler dışarıda.
@@ -512,6 +514,23 @@ Haftalık oran: çekiş setleri itiş setlerinin ~1,5-2 katı.
 - **Progression:** 2×30 sn → daha ağır plaka çifti.
 - **Regression:** Daha hafif plakalar ya da 10-15 sn.
 - **Alternatif:** Wrist roller (yukarı-aşağı 2-3 tur, önkol dayanıklılığı).
+
+### B9. Hammer Curl (hafif, kontrollü giriş)
+- **Hareket adı:** Standing Alternating Dumbbell Hammer Curl (nötr tutuş)
+- **Hedef:** Brachialis ve brachioradialis; dirsek fleksörlerini düşük yükle yeniden yüke alıştırmak. Belirtisiz iki haftadan sonra kademeli giriş (*uygulama pratiği*).
+- **Set sayısı:** 2
+- **Tekrar sayısı / süre:** 12-15/kol
+- **Dinlenme:** 60 sn
+- **Yoğunluk:** 5-7,5 kg, RIR 3+ (failure yok), tempo 2-0-2-0
+- **Ekipman:** Dumbbell
+- **Kurulum:**
+  - Ayakta, dumbbell'lar yanlarda, avuçlar içe bakar (nötr), dirsekler gövdenin yanında.
+  - Omuzlar aşağıda, gövde dik.
+- **Yapılışı:** Kollar sırayla: dirsek gövdeden ayrılmadan dumbbell'ı omuz önüne kaldır, tepede beklemeden 2 sn'de tam uzatarak indir.
+- **Dikkat edilmesi gerekenler:** Dirsek kuralı geçerli: tepede bekleme yok, preacher (dirsek pede dayalı) yok, avuç yukarı ağır curl yok. 4.-5. parmakta karıncalanma, gece belirtisi ya da iç dirsekte his olursa hareket programdan çıkar, kontrolde doktora söyle.
+- **Progression:** Önce tekrar (2×15'e kadar), sonra +1-2,5 kg. Her artış arasında en az 2 hafta belirtisiz geçmeli.
+- **Regression:** Daha hafif ya da tek set.
+- **Alternatif:** Cable rope hammer curl, hafif.
 
 ---
 
@@ -526,7 +545,7 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
 - **Set sayısı:** 3
 - **Tekrar sayısı / süre:** 6-8/taraf
 - **Dinlenme:** 90 sn
-- **Yoğunluk:** Blok 1: kontrollü, RPE 6-7. Blok 2: hızlı ve patlayıcı (hız düşerse set biter).
+- **Yoğunluk:** Başlangıç: boş bar, 3×8/taraf. Blok 1: kontrollü, RPE 6-7. Blok 2: hızlı ve patlayıcı (hız düşerse set biter).
 - **Ekipman:** Landmine + barbell (Blok 1 boş bar ya da +2,5 kg)
 - **Kurulum:**
   - Barbell ucu göğüs önünde, iki el üst üste, kollar neredeyse düz.
@@ -543,7 +562,7 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
 - **Set sayısı:** 3
 - **Tekrar sayısı / süre:** 8-12
 - **Dinlenme:** 2 dk
-- **Yoğunluk:** RIR 2, tempo 2-1-1-1 (üstte 1 sn sık)
+- **Yoğunluk:** Başlangıç: 60 kg ile 3×10, RIR 2'ye göre ayarla. Tempo 2-1-1-1 (üstte 1 sn sık)
 - **Ekipman:** Barbell, flat bench, katlanmış minder ya da havlu (bar altı ped)
 - **Kurulum:**
   - Sırt: kürek kemiğinin alt ucu bench kenarında.
@@ -562,7 +581,7 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
 - **Set sayısı:** 3/bacak
 - **Tekrar sayısı / süre:** 8-10/bacak
 - **Dinlenme:** Bacaklar arası 30 sn, setler arası 90 sn
-- **Yoğunluk:** RIR 2-3, iniş 2-3 sn
+- **Yoğunluk:** Başlangıç: 2 × 10 kg, 3×10/bacak. RIR 2-3, iniş 2-3 sn
 - **Ekipman:** Flat bench (~40-45 cm) ya da 50 cm kutu; dumbbell
 - **Kurulum:**
   - Yükseklik: üstteki diz ~90°'yi geçmeyecek şekilde. Blok 1'de flat bench; 50 cm kutu Blok 2.
@@ -577,7 +596,7 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
 - **Hareket adı:** Push-Up (with plus)
 - **Hedef:** Göğüs, triceps, serratus; One Punch Man'in 100 şınavı için spesifik hazırlık.
 - **Set sayısı:** 3
-- **Tekrar sayısı / süre:** Blok 1: max tekrarın %60-70'i
+- **Tekrar sayısı / süre:** İlk seans: 1. set max (kaydet, OPM başlangıcı), sonraki 2 set max'ın %60-70'i. Blok 1: max tekrarın %60-70'i
 - **Dinlenme:** 90 sn
 - **Yoğunluk:** RIR 2-3, tempo 2-0-1-0
 - **Ekipman:** Mat
@@ -597,8 +616,8 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
 - **Set sayısı:** 3/kol (sağdan başla)
 - **Tekrar sayısı / süre:** 10-12/kol
 - **Dinlenme:** Kollar arası 30 sn, setler arası 90 sn
-- **Yoğunluk:** RIR 2, tempo 2-0-1-1 (üstte bekleme yok)
-- **Ekipman:** Ayarlanabilir bench, dumbbell (sende 15 kg iyi his veriyordu)
+- **Yoğunluk:** Başlangıç: 17,5 kg. RIR 2, tempo 2-0-1-1 (üstte bekleme yok)
+- **Ekipman:** Ayarlanabilir bench, dumbbell
 - **Kurulum:**
   - Bench açısı: 30-45°; göğüs pedde, çene bench'in ucunun üstünde.
   - Ayaklar yerde ya da bench'in ayağına basık.
@@ -648,7 +667,7 @@ Perşembe karate olduğu için alt vücut yükü A'dan düşük (RIR 2-3, hacim 
 - **Hareket adı:** Bent-Knee Sit-Up (arms crossed)
 - **Hedef:** One Punch Man için spesifik adaptasyon: tekrar dayanıklılığı, kalça fleksörü ve karın kası. Sit-up'ın bel riskine dair argüman büyük ölçüde biyomekanik modellemeye dayanıyor; yasaklamıyorum, hacmi kademeli kuruyorum.
 - **Set sayısı:** 3
-- **Tekrar sayısı / süre:** Blok 1: max tekrarın %50-60'ı
+- **Tekrar sayısı / süre:** İlk seans: 1. set max (kaydet, OPM başlangıcı), sonraki 2 set max'ın %50-60'ı. Blok 1: max tekrarın %50-60'ı
 - **Dinlenme:** 60 sn
 - **Yoğunluk:** RIR 3+, akıcı tempo (savurma yok)
 - **Ekipman:** Mat; ayakları sabitlemek için dumbbell ya da bench altı (gerekirse)
@@ -711,8 +730,8 @@ Interval ile power aynı güne konmuyor; ağır alt vücut (A) ile 4×4 arasınd
 - **Set sayısı:** Aşamaya göre (tabloda)
 - **Tekrar sayısı / süre:** 20-40 dk
 - **Dinlenme:** Yürüyüş aralıkları dinlenme sayılır
-- **Yoğunluk:** Koşu kısmı konuşabileceğin tempoda (RPE 4-5); hız hedefi yok
-- **Ekipman:** Maçka parkı yumuşak koşu yolu (asfalta tercih), ya da koşu bandı %1 eğim
+- **Yoğunluk:** Güncel aşama: R2 (R1 tamamlandı, tibialis hafifledi). Koşu kısmı konuşabileceğin tempoda (RPE 4-5); hız hedefi yok
+- **Ekipman:** Maçka parkı yumuşak koşu yolu (asfalta ve banda tercih), yağmurlu günde koşu bandı %1 eğim ya da bisiklet (D1)
 - **Kurulum:**
   - Ayakkabı: koşu ayakkabısı (karate/salon ayakkabısı değil).
   - Adım: kısa ve sık; ayak gövdenin hemen önüne basar (uzun adım topuk darbesini artırır).
@@ -1164,7 +1183,7 @@ Tendon ve kas için kullandığım model Silbernagel'in ağrı takip modelinden 
 ### 8.8 Program ne zaman revize edilir
 
 - **Dirsek/el belirtisi geri gelirse:** Grip ve çekiş hacmi düşürülür, doktor kontrolü.
-- **Curl yasağı kalkarsa:** Hammer curl ve chin-up eklenir; çekiş tutuşları serbestleşir.
+- **Curl:** Hafif hammer curl (B9) 3. haftada eklendi. Doktor curl yasağını tamamen kaldırırsa supinasyonlu curl ve chin-up eklenir; çekiş tutuşları serbestleşir.
 - **Yumruk yasağı kalkarsa:** Landmine rotational push, torba çalışması, D7'ye yumruk eklenir.
 - **Sağ omuz ≥4/10 iki seans üst üste:** B5 ve overhead varyantları çıkar, Blok 1 seviyesine dönülür.
 - **Kilo 3 hafta düşmüyorsa** (uyum iyiyken): kalori ayarı.
