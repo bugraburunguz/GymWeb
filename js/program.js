@@ -30,6 +30,7 @@
         { t: 'Isınma + prehab', ids: ['P1', 'P3', 'P4', 'P6'] },
         { t: 'Çekiş', ids: ['B1', 'B2', 'B3'] },
         { t: 'İtiş', ids: ['B4', 'B5'] },
+        { t: 'Kol (hafif)', ids: ['B9'], note: 'Hafif hammer curl; dirsek kuralları geçerli, failure yok.' },
         { t: 'Core', ids: ['B6'] },
         { t: 'Grip', ids: ['B7', 'B8'] },
         { t: 'Koşu', ids: ['D3'], note: 'Bulunduğun yürü-koş aşamasının tamamı (koşu bandı ya da park).' }
